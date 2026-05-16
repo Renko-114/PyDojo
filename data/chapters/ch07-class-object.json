@@ -1,0 +1,407 @@
+{
+  "id": "ch07",
+  "title": "类与对象",
+  "order": 7,
+  "total_questions": 19,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". 类中有一个特殊的变量，它表示当前对象自身，并可以访问类的成员，该变量是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "self"
+            },
+            {
+              "label": "B",
+              "text": "this"
+            },
+            {
+              "label": "C",
+              "text": "me"
+            },
+            {
+              "label": "D",
+              "text": "与类同名"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-01",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 构造函数是类的一个特殊函数，Python中的构造函数的名称是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "与类同名"
+            },
+            {
+              "label": "B",
+              "text": "\\_\\_construct\\_\\_"
+            },
+            {
+              "label": "C",
+              "text": "\\_\\_init\\_\\_"
+            },
+            {
+              "label": "D",
+              "text": "init"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-02",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 构造函数\\_\\_init\\_\\_()的作用是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "一般成员方法"
+            },
+            {
+              "label": "B",
+              "text": "类的初始化"
+            },
+            {
+              "label": "C",
+              "text": "对象的初始化"
+            },
+            {
+              "label": "D",
+              "text": "对象的建立"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-03",
+          "answer": [
+            "C"
+          ],
+          "explanation": "构造函数\\_\\_init\\_\\_()的作用是在初始化一个对象时自动调用，而不是用于类的初始化。"
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 面向对象的三大特性不包括（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "继承"
+            },
+            {
+              "label": "B",
+              "text": "重写"
+            },
+            {
+              "label": "C",
+              "text": "多态"
+            },
+            {
+              "label": "D",
+              "text": "封装"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-04",
+          "answer": [
+            "B"
+          ],
+          "explanation": "面向对象的三大特性：封装、继承、多态。"
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": "在Python中，对类属性正确的访问方式应该是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "对象名.属性名"
+            },
+            {
+              "label": "B",
+              "text": "对象名.属性名()"
+            },
+            {
+              "label": "C",
+              "text": "类名.属性名"
+            },
+            {
+              "label": "D",
+              "text": "类名.属性名()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-05",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": "下面有关类的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "实例方法在定义的时候可以没有参数"
+            },
+            {
+              "label": "B",
+              "text": "类就是对现实世界中一些事物的封装"
+            },
+            {
+              "label": "C",
+              "text": "属性是类的特征，方法是类的行为"
+            },
+            {
+              "label": "D",
+              "text": "在游戏开发中，更多的是使用面向对象开发，而不是面向过程开发"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-06",
+          "answer": [
+            "A"
+          ],
+          "explanation": "实例方法必须要有一个self参数，也就是至少有1个参数。"
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": "下面有关静态方法和类方法的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "静态方法没有self参数，可以被类直接调用"
+            },
+            {
+              "label": "B",
+              "text": "静态方法就是类中的一个普通函数"
+            },
+            {
+              "label": "C",
+              "text": "类方法在定义时需要用到self参数"
+            },
+            {
+              "label": "D",
+              "text": "实例可以调用类方法"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-07",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": "下面有关构造函数的说法，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "构造函数的名字是：\\_\\_init\\_\\_"
+            },
+            {
+              "label": "B",
+              "text": "对象创建时，自动调用构造函数"
+            },
+            {
+              "label": "C",
+              "text": "构造函数可以同时传递多个参数"
+            },
+            {
+              "label": "D",
+              "text": "构造函数在定义的时候可以没有参数"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-08",
+          "answer": [
+            "D"
+          ],
+          "explanation": "构造函数至少也有一个self参数。"
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": ". 下面创建类的语法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "class food:"
+            },
+            {
+              "label": "B",
+              "text": "class Food:"
+            },
+            {
+              "label": "C",
+              "text": "Class food:"
+            },
+            {
+              "label": "D",
+              "text": "Class Food:"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-09",
+          "answer": [
+            "B"
+          ],
+          "explanation": "class是一个关键字，首字母不能大写。对于类名来说，需要使用大驼峰命名法，其首字母需要大写。"
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": ". ball = Ball()表示创建了一个ball对象。如果想要调用ball对象的play()方法，下面语法正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ball.play()"
+            },
+            {
+              "label": "B",
+              "text": "ball.Play()"
+            },
+            {
+              "label": "C",
+              "text": "Ball.play()"
+            },
+            {
+              "label": "D",
+              "text": "Ball.Play()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-10",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": "下面这个Python程序的输出结果是（ ）。\n\nclass People:\n\nname = \\'Jack\\'\n\ndef \\_\\_init\\_\\_(self, name, age):\n\nself.name = name\n\nself.age = age\n\np = People(\\'Tony\\', 18)\n\nprint(p.name)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'Jack\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'Tony\\'"
+            },
+            {
+              "label": "C",
+              "text": "name"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch07-si-11",
+          "answer": [
+            "B"
+          ],
+          "explanation": "如果实例属性和类属性相同，那么实例属性的值就会覆盖类属性的值。"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 在定义类时，实例方法的第一个参数名称必须是self。",
+          "id": "ch07-tr-01",
+          "answer": "false",
+          "explanation": "实例方法的第一个参数使用其他名称也是可以的，只不过一般约定俗成使用self而已。你可以自行测试一下。"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 通过对象不能调用类方法和静态方法。",
+          "id": "ch07-tr-02",
+          "answer": "false"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". Python中没有严格意义上的私有成员。",
+          "id": "ch07-tr-03",
+          "answer": "true"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 类方法其实就是静态方法。",
+          "id": "ch07-tr-04",
+          "answer": "false"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 定义类时所有实例方法的第一个参数用来表示对象本身，在类的外部通过对象名来调用实例方法时不需要为该参数传值。",
+          "id": "ch07-tr-05",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、问答题",
+      "type": "short_answer",
+      "questions": [
+        {
+          "number": 1,
+          "type": "short_answer",
+          "stem": ". 请简述一下Python中实例方法、类方法和静态方法之间的区别是什么？",
+          "id": "ch07-sh-01",
+          "answer": "（1）实例方法：在类中定义的方法默认都是实例方法。实例方法与对象有关，它的第一个参数一般是self，其中self指的是当前对象。\n\n（2）类方法：类方法与类绑定，而不是与类的对象绑定。类方法需要使用@classmethod关键字来创建，它的第一个参数一般是cls。其中cls表示当前类。\n\n（3）静态方法：静态方法与定义它的类没有直接关系，它的封装主要为了程序逻辑的清晰。静态方法需要使用@staticmethod关键字来创建。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": "定义一个类InputOutput，它的实例包含两个方法：一个是getstr()，用于获取原始的字符串；另外一个是printstr()，用于将接收的字符串以大写方式输出。\n\n答案：\n\nclass InputOutput:\n\ndef \\_\\_init\\_\\_(self, string):\n\nself.string = string\n\ndef getstr(self):\n\nresult = self.string\n\nprint(result)\n\ndef printstr(self):\n\nresult = self.string.upper()\n\nprint(result)\n\nio = InputOutput(\\'Python\\')\n\nio.getstr()\n\nio.printstr",
+          "answer": "**\n\nclass InputOutput:\n\ndef \\_\\_init\\_\\_(self, string):\n\nself.string = string\n\ndef getstr(self):\n\nresult = self.string\n\nprint(result)\n\ndef printstr(self):\n\nresult = self.string.upper()\n\nprint(result)\n\nio = InputOutput(\\'Python\\')\n\nio.getstr()\n\nio.printstr()",
+          "id": "ch07-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 定义一个Grade类，它的实例有3个属性：web、java、sql，分别对应3门课的成绩。此外实例包含两个方法：一个是getsum()，用来获取这3门课的总成绩；另外一个是getavg()，用于获取这3门课的平均分。\n\n答案：\n\nclass Grade:\n\ndef \\_\\_init\\_\\_(self, web, java, sql):\n\nself.web = web\n\nself.java = java\n\nself.sql = sql\n\ndef getsum(self):\n\ntotal = self.web + self.java + self.sql\n\nprint(total)\n\ndef getavg(self):\n\navg = (self.web + self.java + self.sql) / 3\n\nprint(avg)\n\ng = Grade(90, 80, 100)\n\ng.getsum()\n\ng.getavg",
+          "answer": "class Grade:\n\ndef \\_\\_init\\_\\_(self, web, java, sql):\n\nself.web = web\n\nself.java = java\n\nself.sql = sql\n\ndef getsum(self):\n\ntotal = self.web + self.java + self.sql\n\nprint(total)\n\ndef getavg(self):\n\navg = (self.web + self.java + self.sql) / 3\n\nprint(avg)\n\ng = Grade(90, 80, 100)\n\ng.getsum()\n\ng.getavg()",
+          "id": "ch07-co-02"
+        }
+      ]
+    }
+  ]
+}

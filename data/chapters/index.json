@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ch01",
+    "title": "基础知识",
+    "order": 1,
+    "filename": "ch01-basics.json",
+    "question_counts": {
+      "single_choice": 31,
+      "true_false": 10,
+      "short_answer": 2,
+      "coding": 4
+    }
+  },
+  {
+    "id": "ch02",
+    "title": "列表与元组",
+    "order": 2,
+    "filename": "ch02-list-tuple.json",
+    "question_counts": {
+      "single_choice": 26,
+      "true_false": 12,
+      "fill_blank": 31,
+      "short_answer": 3,
+      "coding": 8
+    }
+  },
+  {
+    "id": "ch03",
+    "title": "字符串",
+    "order": 3,
+    "filename": "ch03-string.json",
+    "question_counts": {
+      "single_choice": 16,
+      "true_false": 7,
+      "fill_blank": 21,
+      "coding": 7
+    }
+  },
+  {
+    "id": "ch04",
+    "title": "字典与集合",
+    "order": 4,
+    "filename": "ch04-dict-set.json",
+    "question_counts": {
+      "single_choice": 15,
+      "true_false": 7,
+      "fill_blank": 13,
+      "coding": 5
+    }
+  },
+  {
+    "id": "ch05",
+    "title": "流程控制",
+    "order": 5,
+    "filename": "ch05-flow-control.json",
+    "question_counts": {
+      "single_choice": 21,
+      "true_false": 3,
+      "fill_blank": 4,
+      "coding": 13
+    }
+  },
+  {
+    "id": "ch06",
+    "title": "函数",
+    "order": 6,
+    "filename": "ch06-function.json",
+    "question_counts": {
+      "single_choice": 18,
+      "true_false": 16,
+      "fill_blank": 1
+    }
+  },
+  {
+    "id": "ch07",
+    "title": "类与对象",
+    "order": 7,
+    "filename": "ch07-class-object.json",
+    "question_counts": {
+      "single_choice": 11,
+      "true_false": 5,
+      "short_answer": 1,
+      "coding": 2
+    }
+  },
+  {
+    "id": "ch08",
+    "title": "异常",
+    "order": 8,
+    "filename": "ch08-exception.json",
+    "question_counts": {
+      "single_choice": 5,
+      "true_false": 4,
+      "short_answer": 1,
+      "coding": 1
+    }
+  },
+  {
+    "id": "ch09",
+    "title": "模块",
+    "order": 9,
+    "filename": "ch09-module.json",
+    "question_counts": {
+      "single_choice": 9,
+      "true_false": 5,
+      "fill_blank": 5,
+      "short_answer": 2,
+      "coding": 7
+    }
+  },
+  {
+    "id": "ch10",
+    "title": "文件",
+    "order": 10,
+    "filename": "ch10-file.json",
+    "question_counts": {
+      "single_choice": 7,
+      "true_false": 10,
+      "short_answer": 3,
+      "coding": 4
+    }
+  }
+]

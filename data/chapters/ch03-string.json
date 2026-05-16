@@ -1,0 +1,795 @@
+{
+  "id": "ch03",
+  "title": "字符串",
+  "order": 3,
+  "total_questions": 51,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": "想要获取字符串中的某一个字符，我们可以使用（ ）来实现。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "str\\[n\\]"
+            },
+            {
+              "label": "B",
+              "text": "count()"
+            },
+            {
+              "label": "C",
+              "text": "split()"
+            },
+            {
+              "label": "D",
+              "text": "index()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-01",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 如果有一个字符串，使用什么方式可以打印出换行的子串？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "使用空格"
+            },
+            {
+              "label": "B",
+              "text": "使用\\\\n"
+            },
+            {
+              "label": "C",
+              "text": "使用\\\\\\\\"
+            },
+            {
+              "label": "D",
+              "text": "使用\\\\t"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-02",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 有一个字符串s，如果想要获取从右向左的第3个字符，应该使用（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "s\\[-2\\]"
+            },
+            {
+              "label": "B",
+              "text": "s\\[-3\\]"
+            },
+            {
+              "label": "C",
+              "text": "s\\[: -2\\]"
+            },
+            {
+              "label": "D",
+              "text": "s\\[:-3\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-03",
+          "answer": [
+            "B"
+          ],
+          "explanation": "对于负数索引而言，它是从-1开始的，而不是从0开始的。因此从右向左的第1个字符是s\\[-1\\]，从右向左的第3个字符是s\\[-3\\]。"
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 有两个字符串\\'abc\\'和\\'火龙果\\'，它们的长度依次是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3, 3"
+            },
+            {
+              "label": "B",
+              "text": "3, 6"
+            },
+            {
+              "label": "C",
+              "text": "3, 12"
+            },
+            {
+              "label": "D",
+              "text": "6, 6"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-04",
+          "answer": [
+            "A"
+          ],
+          "explanation": "在Python中，默认情况下，一个英文字母或一个中文汉字的长度都是1。"
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 下列运算符的使用中，错误的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1 + \\'a\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\[1, 2\\] + \\[3, 4\\]"
+            },
+            {
+              "label": "C",
+              "text": "3 \\* \\'abc\\'"
+            },
+            {
+              "label": "D",
+              "text": "-10 % -3"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-05",
+          "answer": [
+            "A"
+          ],
+          "explanation": "D中，-10 % -3返回的结果为-1。"
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 如果有一个字符串s = \\'a\\\\nb\\\\nc\\'，那么len(s)的值是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "5"
+            },
+            {
+              "label": "C",
+              "text": "7"
+            },
+            {
+              "label": "D",
+              "text": "9"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-06",
+          "answer": [
+            "B"
+          ],
+          "explanation": "字符串s有5个字符，分别是：a、\\\\n、b、\\\\n、c，因此len(s)的值为5。需要注意的是，\"\\\\n\"是一个换行符，它代表的是1个字符，而不是2个字符。"
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": ". 表达式\\'ab\\' + \\'c\\' \\* 2的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'abc2\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'abcabc\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'abcc\\'"
+            },
+            {
+              "label": "D",
+              "text": "\\'ababc\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-07",
+          "answer": [
+            "C"
+          ],
+          "explanation": "\\'ab\\' + \\'c\\' \\* 2等价于\\'ab\\' + \\'cc\\'，所以值\\'abcc\\'。"
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": "print(\\'a\\' \\< \\'b\\' \\< \\'c\\')的输出结果是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "b"
+            },
+            {
+              "label": "B",
+              "text": "c"
+            },
+            {
+              "label": "C",
+              "text": "True"
+            },
+            {
+              "label": "D",
+              "text": "False"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-08",
+          "answer": [
+            "C"
+          ],
+          "explanation": "\\'a\\'\\<\\'b\\'\\<\\'c\\'等价于\\'a\\'\\<\\'b\\' and \\'b\\'\\<\\'c\\'，也就是True and True，其结果就是True。"
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": ". 已知字符串s1 = \\'python\\'，s2 = \\'Python\\'，那么表达式s1 \\> s2的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'python\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'Python\\'"
+            },
+            {
+              "label": "C",
+              "text": "True"
+            },
+            {
+              "label": "D",
+              "text": "False"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-09",
+          "answer": [
+            "C"
+          ],
+          "explanation": "对于ASCII码，我们需要知道以下几点结论（任何编程语言都适用）：\n\n- 比较两个字符的大小，其实我们比较的是它们对应的ASCII码大小。\n\n- 对于A\\~Z来说，A的ASCII码最大，Z的ASCII码最小。同样地，对于a\\~z来说，a的ASCII码最大，z的ASCII码最小。\n\n- ASCII码大小排序：\\[0\\~9\\] \\<\\[A\\~Z\\]\\<\\[a\\~z\\]，也就是：数字\\<大写字母\\<小写字母。"
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": ". 有一个字符串s = \\'abcd\\'，如果想要将s变为\\'ebcd\\'，则下列语句中正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "s\\[0\\] = \\'e\\'"
+            },
+            {
+              "label": "B",
+              "text": "s.replace(\\'a\\', \\'e\\')"
+            },
+            {
+              "label": "C",
+              "text": "s = \\'e\\' + s\\[1:\\]"
+            },
+            {
+              "label": "D",
+              "text": "s\\[-4\\] = \\'e\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-10",
+          "answer": [
+            "C"
+          ],
+          "explanation": "在B中，replace()方法并不会修改原字符串，而是返回一个新字符串。如果改为s = s.replace(\\'a\\', \\'e\\')，这样才是正确的。"
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": ". 在运行下面的Python程序段时，通过键盘输入\"6\"，则运行结果是（ ）。\n\ns = input()\n\nprint(s\\*3)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "666"
+            },
+            {
+              "label": "B",
+              "text": "sss"
+            },
+            {
+              "label": "C",
+              "text": "18"
+            },
+            {
+              "label": "D",
+              "text": "s\\*3"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-11",
+          "answer": [
+            "A"
+          ],
+          "explanation": "从input()函数接收到的值，本质上是一个字符串。"
+        },
+        {
+          "number": 12,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的输出结果是（ ）。\n\ns = r\\'\\\\\\'Beauty\\\\\\' And The Beast\\'\n\nprint(s)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Beauty And The Beast"
+            },
+            {
+              "label": "B",
+              "text": "\\'Beauty\\' And The Beast"
+            },
+            {
+              "label": "C",
+              "text": "\\\\\\'Beauty\\\\\\' And The Beast"
+            },
+            {
+              "label": "D",
+              "text": "程序报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-12",
+          "answer": [
+            "C"
+          ],
+          "explanation": "字符串前面加上了\"r\"或\"R\"，就表示该字符串是一个原始字符串。"
+        },
+        {
+          "number": 13,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的输出结果是（ ）。\n\ns = \\'Rome was not built in a day.\\'\n\nprint(s.find(\\'rome\\'))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "1"
+            },
+            {
+              "label": "C",
+              "text": "-1"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-13",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 14,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的输出结果是（ ）。\n\ns = \\'Hello world\\'\n\nresult = s\\[6:11\\]\n\nprint(type(result))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\<class \\'int\\'\\>"
+            },
+            {
+              "label": "B",
+              "text": "\\<class \\'list\\'\\>"
+            },
+            {
+              "label": "C",
+              "text": "\\<class \\'tuple\\'\\>"
+            },
+            {
+              "label": "D",
+              "text": "\\<class \\'str\\'\\>"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-14",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 15,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的输出结果是（ ）。\n\ns = \\'I am loser, you are loser, all are loser.\\'\n\nresult = s.replace(\\'loser\\', \\'hero\\')\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "I am hero, you are hero, all are hero."
+            },
+            {
+              "label": "B",
+              "text": "I am \\'hero\\', you are \\'hero\\', all are \\'hero\\'."
+            },
+            {
+              "label": "C",
+              "text": "I am hero, you are loser, all are loser."
+            },
+            {
+              "label": "D",
+              "text": "I am \\'hero\\', you are loser, all are loser."
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-15",
+          "answer": [
+            "A"
+          ],
+          "explanation": "默认情况下，replace()方法会替换所有找到的子串。"
+        },
+        {
+          "number": 16,
+          "type": "single_choice",
+          "stem": ". 下面这个Python程序段运行后，控制台的输出结果是（ ）。\n\ns = \\'Doing is better than than saying.\\'\n\nprint(r\\'\\\\n\\' + s\\[:15\\])",
+          "choices": [
+            {
+              "label": "A",
+              "text": "直接输出：\\\\nDoing is better"
+            },
+            {
+              "label": "B",
+              "text": "直接输出：\\'\\\\nDoing is better\\'"
+            },
+            {
+              "label": "C",
+              "text": "直接输出：\\\\nDoing is better th"
+            },
+            {
+              "label": "D",
+              "text": "先换行，然后在新的一行中输出：Doing is better"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch03-si-16",
+          "answer": [
+            "A"
+          ],
+          "explanation": "r\\'\\\\n\\'前面加上了\"r\"，表示这是一个原始字符，而不是一个换行符，因此不会换行。然后每一个空格都会作为一个字符来处理，并且控制台输出结果是不带引号的。"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 放在一对三引号之间的任何内容都会被认为是注释。",
+          "id": "ch03-tr-01",
+          "answer": "false"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 可以使用切片的方式来修改一个字符串。",
+          "id": "ch03-tr-02",
+          "answer": "false"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 一个字符指的是长度为1的字符串。",
+          "id": "ch03-tr-03",
+          "answer": "true"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 字符串使用\"0\"来标识字符串的结束。",
+          "id": "ch03-tr-04",
+          "answer": "false"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 三引号字符串中可以包含换行符、回车符等特殊字符。",
+          "id": "ch03-tr-05",
+          "answer": "true"
+        },
+        {
+          "number": 6,
+          "type": "true_false",
+          "stem": ". 如果需要将大量字符串连接成一个字符串，使用join()方法比\"+\"运算符具有更高的效率。",
+          "id": "ch03-tr-06",
+          "answer": "true"
+        },
+        {
+          "number": 7,
+          "type": "true_false",
+          "stem": ". Python运算符％不仅可以用来求余数，还可以用来格式化字符串。",
+          "id": "ch03-tr-07",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'ab\\' in \\'acbed\\'的值为 。",
+          "id": "ch03-fi-01",
+          "answer": [
+            "False"
+          ],
+          "explanation": "in运算符只能判断一个元素是否存在于序列中。对于字符串来说，它的每一个字符就是它的一个元素，因此in运算符只能判断单个字符是否存在于字符串中，而不能判断一个子串是否存在于字符串中（子串并不是字符串的一个元素）。"
+        },
+        {
+          "number": 2,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'a\\' in \\[\\'abcdef\\'\\]的值为 。",
+          "id": "ch03-fi-02",
+          "answer": [
+            "\\'abcdef\\'\\]的值为 [False"
+          ],
+          "explanation": "\\[\\'abcdef\\'\\]是一个列表，它只有一个元素\\'abcdef\\'，因此列表中并不存在\\'a\\'这个元素，返回值就是False。"
+        },
+        {
+          "number": 3,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'abc10\\'.isalnum()的值为 ，表达式\\'abc10\\'.isdigit()的值为 。",
+          "id": "ch03-fi-03",
+          "answer": [
+            "True",
+            "False"
+          ],
+          "explanation": "isalnum()方法用于判断字符串是否只包含数字或英文字母，isdigit()方法用于判断字符串是否只包含数字。"
+        },
+        {
+          "number": 4,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'test.py\\'.endswith(\\'.py\\')的值为 。",
+          "id": "ch03-fi-04",
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "fill_blank",
+          "stem": ". 已知path = \\'C:\\\\windows\\\\notepad.exe\\'，那么path.endswith(\\'.exe\\')的值为 。",
+          "id": "ch03-fi-05",
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'abcabcabc\\'.count(\\'abc\\')的值为 。",
+          "id": "ch03-fi-06",
+          "answer": [
+            "3"
+          ],
+          "explanation": "\\'abcabcabc\\'包含3个\\'abc\\'子串，所以值为3。"
+        },
+        {
+          "number": 7,
+          "type": "fill_blank",
+          "stem": ". 表达式len(\\'abc\\'.ljust(20))的值为 。",
+          "id": "ch03-fi-07",
+          "answer": [
+            "20"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'abcab\\'.strip(\\'ab\\')的值为 。",
+          "id": "ch03-fi-08",
+          "answer": [
+            "\\'c\\'"
+          ],
+          "explanation": "strip()方法用于在字符串\"两边\"去除符合条件的字符。"
+        },
+        {
+          "number": 9,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'aaapython\\'.strip(\\'a\\')的值为 。",
+          "id": "ch03-fi-09",
+          "answer": [
+            "\\'python\\'"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'Hello Python\\'.upper()的值为 。",
+          "id": "ch03-fi-10",
+          "answer": [
+            "\\'HELLO PYTHON\\'"
+          ]
+        },
+        {
+          "number": 11,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'Hello World\\'.lower()的值为 。",
+          "id": "ch03-fi-11",
+          "answer": [
+            "\\'hello world\\'"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'I like Python\\'.find(\\'python\\')的值为 。",
+          "id": "ch03-fi-12",
+          "answer": [
+            "-1"
+          ],
+          "explanation": "对于find()方法来说，如果没有找到符合条件的子串，就会返回-1。"
+        },
+        {
+          "number": 13,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'\\'.join(list(\\'Python\\'))的值为 。",
+          "id": "ch03-fi-13",
+          "answer": [
+            "\\'Python\\'"
+          ]
+        },
+        {
+          "number": 14,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\'hello world\\'，那么表达式x.replace(\\'l\\', \\'g\\')的值为 。",
+          "id": "ch03-fi-14",
+          "answer": [
+            "\\'heggo worgd\\'"
+          ]
+        },
+        {
+          "number": 15,
+          "type": "fill_blank",
+          "stem": ". 表达式\\':\\'.join(\\'hello world\\'.split())的执行结果是 。",
+          "id": "ch03-fi-15",
+          "answer": [
+            "\\'hello:world\\'"
+          ]
+        },
+        {
+          "number": 16,
+          "type": "fill_blank",
+          "stem": ". 表达式\\':\\'.join(\\'1,2,3,4,5\\'.split(\\',\\'))的值为 。",
+          "id": "ch03-fi-16",
+          "answer": [
+            "\\'1:2:3:4:5\\'"
+          ]
+        },
+        {
+          "number": 17,
+          "type": "fill_blank",
+          "stem": ". 已知path = r\\'C:\\\\test.html\\'，那么path\\[:-4\\] + \\'py\\'的值为 。",
+          "id": "ch03-fi-17",
+          "answer": [
+            ":-4\\] + \\'py\\'的值为 [\\'C:\\\\test.py\\'"
+          ],
+          "explanation": "path\\[:-4\\]获取的范围是开始到倒数第4个元素（不包含倒数第4个元素）。"
+        },
+        {
+          "number": 18,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\'hello world\\'，那么表达式x.find(\\'a\\')的值为 ，而表达式x.rfind(\\'a\\')的值为 。",
+          "id": "ch03-fi-18",
+          "answer": [
+            "-1",
+            "-1"
+          ]
+        },
+        {
+          "number": 19,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'aaasdf\\'.lstrip(\\'as\\')的值为 ，表达式\\'aaasdf\\'.rstrip(\\'af\\')的值为 ，表达式\\'aaasdf\\'.strip(\\'af\\')的值为 。",
+          "id": "ch03-fi-19",
+          "answer": [
+            "\\'df\\'",
+            "\\'aaasd\\'",
+            "\\'sd\\'"
+          ],
+          "explanation": "lstrip(\\'as\\')表示会从字符串的左边进行判断，只要是字符\\'a\\'或\\'s\\'，都会被去除，直到第一个不是\\'a\\'或\\'s\\'的字符，就停止动作。\n\nstrip()、lstrip()和rstrip()这3个方法的语法是一样的，只不过去除的方向不一样而已。"
+        },
+        {
+          "number": 20,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'Doing is better than saying\\'.startswith(\\'doing\\')的值为 。",
+          "id": "ch03-fi-20",
+          "answer": [
+            "False"
+          ]
+        },
+        {
+          "number": 21,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'abcabcabc\\'.rindex(\\'abc\\')的值为 。",
+          "id": "ch03-fi-21",
+          "answer": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": "请使用至少两种方式来获取字符串\\'Python\\'中\"y\"这个字符，只需要写出表示方式即可，不用编程。其中，字符串名为s。\n\n答案：\n\n（1）s\\[1\\]\n\n（2）s\\[1:2\\]\n\n（3）s\\[-5\\]\n\n（4）s\\[-5:-4\\]",
+          "answer": "（1）s\\[1\\]\n\n（2）s\\[1:2\\]\n\n（3）s\\[-5\\]\n\n（4）s\\[-5:-4\\]",
+          "id": "ch03-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 输入一个字符串，其中的字符用英文逗号隔开，比如\\'1,2,3,4,5\\'。然后将所有字符连接成字符串\\'12345\\'。\n\n答案：\n\ns = input(\\'请输入一个字符串：\\')\n\nresult = \\'\\'.join(s.split(\\',\\'))\n\nprint(result)",
+          "answer": "s = input(\\'请输入一个字符串：\\')\n\nresult = \\'\\'.join(s.split(\\',\\'))\n\nprint(result)",
+          "id": "ch03-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 编写一个程序，将\\'1,2,3\\'转换为\\[1, 2, 3\\]。\n\n答案：\n\ns = \\'1,2,3\\'\n\nresult = \\[\\]\n\nfor item in s.split(\\',\\'):\n\nresult.append(int(item))\n\nprint(result)",
+          "answer": "s = \\'1,2,3\\'\n\nresult = \\[\\]\n\nfor item in s.split(\\',\\'):\n\nresult.append(int(item))\n\nprint(result)",
+          "id": "ch03-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 输入一个字符串，将字符串按照空格进行分割，然后逐行打印出来。\n\n答案：\n\ns = input(\\'请输入一个字符串：\\')\n\nresult = s.split(\\' \\')\n\nfor item in result:\n\nprint(item)",
+          "answer": "**\n\ns = input(\\'请输入一个字符串：\\')\n\nresult = s.split(\\' \\')\n\nfor item in result:\n\nprint(item)",
+          "id": "ch03-co-04"
+        },
+        {
+          "number": 5,
+          "type": "coding",
+          "stem": "输入一个字符串，然后将里面的字符串顺序颠倒。比如输入\\'abcde\\'，最后输出的是\\'edcba\\'。\n\n答案：\n\ns = input(\\'请输入一个字符串：\\')\n\nresult = \\'\\'\n\nfor i in range(len(s)-1, -1, -1):\n\nresult += s\\[i\\]\n\nprint(result)",
+          "answer": "**\n\ns = input(\\'请输入一个字符串：\\')\n\nresult = \\'\\'\n\nfor i in range(len(s)-1, -1, -1):\n\nresult += s\\[i\\]\n\nprint(result)",
+          "id": "ch03-co-05"
+        },
+        {
+          "number": 6,
+          "type": "coding",
+          "stem": "请将字符串\\'Hello Python\\'中的\"o\"全部删除，也就是最终得到的结果是\"Hell Pythn\"。这里不允许使用字符串的replace()方法。\n\n答案：\n\ns = \\'Hello Python\\'\n\nresult = \\'\\';\n\nfor i in range(len(s)):\n\nif s\\[i\\] != \\'o\\':\n\nresult += s\\[i\\]\n\nprint(result)",
+          "answer": "s = \\'Hello Python\\'\n\nresult = \\'\\';\n\nfor i in range(len(s)):\n\nif s\\[i\\] != \\'o\\':\n\nresult += s\\[i\\]\n\nprint(result)",
+          "id": "ch03-co-06"
+        },
+        {
+          "number": 7,
+          "type": "coding",
+          "stem": ". 有一个字符串\\'Can you can a can as a Canner can can a can.\\'，请找出所有字符c的个数（不区分大小写），然后输出结果。\n\n答案：\n\ns = \\'Can you can a can as a Canner can can a can.\\'\n\ncount = 0\n\nfor char in s:\n\nif char == \\'c\\' or char == \\'C\\':\n\ncount += 1\n\nprint(count)",
+          "answer": "**\n\ns = \\'Can you can a can as a Canner can can a can.\\'\n\ncount = 0\n\nfor char in s:\n\nif char == \\'c\\' or char == \\'C\\':\n\ncount += 1\n\nprint(count)",
+          "id": "ch03-co-07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "ch08",
+  "title": "异常",
+  "order": 8,
+  "total_questions": 11,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". 在Python中，（ ）类是所有异常类的父类。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Error"
+            },
+            {
+              "label": "B",
+              "text": "Throw"
+            },
+            {
+              "label": "C",
+              "text": "Exception"
+            },
+            {
+              "label": "D",
+              "text": "BaseException"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch08-si-01",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 在异常处理中，关闭文件、释放资源、关闭数据库等操作都是由（ ）来完成的。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "trye子句"
+            },
+            {
+              "label": "B",
+              "text": "catch子句"
+            },
+            {
+              "label": "C",
+              "text": "else子句"
+            },
+            {
+              "label": "D",
+              "text": "finally子句"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch08-si-02",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": "在异常处理中，else子句一般用于（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "处理异常"
+            },
+            {
+              "label": "B",
+              "text": "没有发生异常时做的事情"
+            },
+            {
+              "label": "C",
+              "text": "不满足if条件时做的事情"
+            },
+            {
+              "label": "D",
+              "text": "处理异常并同时还在做的事情"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch08-si-03",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": "如果试图打开一个不存在的文件时，会触发的异常是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "KeyError"
+            },
+            {
+              "label": "B",
+              "text": "NameError"
+            },
+            {
+              "label": "C",
+              "text": "SyntaxError"
+            },
+            {
+              "label": "D",
+              "text": "IOError"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch08-si-04",
+          "answer": [
+            "D"
+          ],
+          "explanation": "如果打开一个不存在的文件，会触发一个FileNotFoundError异常。而这个FileNotFoundError就是IOError的子类。也就是说，这里触发的异常可以是FileNotFoundError，也可以是IOError。\n\n我们可以用下面这段代码证明一下，如果except部分会执行，说明触发了IOError\n\ntry:\n\nfile = open(r\\'files\\\\a.txt\\', \\'r\\')\n\nexcept IOError:\n\nprint(\\'触发了IOError\\')"
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 运行代码的过程中出现如下所示的错误提示，其原因是（ ）。\n\n\\>\\>\\> \\$lvyestudy = \\\"Chinese\\\"\n\nSyntaxError: invalid syntax",
+          "choices": [
+            {
+              "label": "A",
+              "text": "变量名\\$lvyestudy太长"
+            },
+            {
+              "label": "B",
+              "text": "应该写成\\$lvyestudy = \\'Chinese\\'"
+            },
+            {
+              "label": "C",
+              "text": "变量名不能使用\"\\$\"开头"
+            },
+            {
+              "label": "D",
+              "text": "句尾漏了加上分号以表示语句的结束"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch08-si-05",
+          "answer": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 使用列表对象的remove()方法可以删除列表中首次出现的指定元素，如果列表中不存在要删除的指定元素则抛出异常。",
+          "id": "ch08-tr-01",
+          "answer": "true"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 异常处理结构也不是万能的，处理异常的代码也有引发异常的可能。",
+          "id": "ch08-tr-02",
+          "answer": "true"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 异常处理结构中的finally块中代码，仍然有可能出错从而再次引发异常。",
+          "id": "ch08-tr-03",
+          "answer": "true"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 在try-except-else语句中，如果try块中的语句引发了异常，则会执行else块中的代码。",
+          "id": "ch08-tr-04",
+          "answer": "false"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、问答题",
+      "type": "short_answer",
+      "questions": [
+        {
+          "number": 1,
+          "type": "short_answer",
+          "stem": ". 在异常处理中，try、except、else、finally这几个子句分别有什么作用？",
+          "id": "ch08-sh-01",
+          "answer": "try子句后面接的是你认为可能会出错的代码，except子句后面接的是出现异常时的处理代码。如果希望代码块没有发生异常时做一些事情，可以使用else子句。如果希望代码块不管有没有发生异常，都继续执行某些语句，可以使用finally子句。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": ". 假如有一个字符串s = \\'Hello Python\\'，编写一个程序，让用户输入两个整数：m、n，然后使用s\\[m\\]、s\\[n\\]来获取字符串的某一个字符。要求使用异常处理，如果用户输入不是整数或该整数超出索引，就给出相应的错误提示。如果用户输入是正确的，就把m和n作为字典的键，s\\[m\\]和s\\[n\\]作为字典的值，保存到字典d中去。\n\n答案：\n\ns = \\'Hello Python\\'\n\nm = int(input(\\'请输入第1个整数：\\'))\n\nn = int(input(\\'请输入第2个整数：\\'))\n\ntry:\n\nvalue1 = s\\[m\\]\n\nvalue2 = s\\[n\\]\n\nexcept Exception as e:\n\nprint(e)\n\nelse:\n\nd = {}\n\nd\\[m\\] = s\\[m\\]\n\nd\\[n\\] = s\\[n\\]\n\nprint(d)",
+          "answer": "s = \\'Hello Python\\'\n\nm = int(input(\\'请输入第1个整数：\\'))\n\nn = int(input(\\'请输入第2个整数：\\'))\n\ntry:\n\nvalue1 = s\\[m\\]\n\nvalue2 = s\\[n\\]\n\nexcept Exception as e:\n\nprint(e)\n\nelse:\n\nd = {}\n\nd\\[m\\] = s\\[m\\]\n\nd\\[n\\] = s\\[n\\]\n\nprint(d)",
+          "id": "ch08-co-01"
+        }
+      ]
+    }
+  ]
+}

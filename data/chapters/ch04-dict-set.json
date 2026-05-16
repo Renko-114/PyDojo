@@ -1,0 +1,695 @@
+{
+  "id": "ch04",
+  "title": "字典与集合",
+  "order": 4,
+  "total_questions": 40,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". 下面哪一种属于Python的映射类型？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "str"
+            },
+            {
+              "label": "B",
+              "text": "list"
+            },
+            {
+              "label": "C",
+              "text": "tuple"
+            },
+            {
+              "label": "D",
+              "text": "dict"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-01",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 下面数据类型中，可以作为字典的键是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "列表"
+            },
+            {
+              "label": "B",
+              "text": "集合"
+            },
+            {
+              "label": "C",
+              "text": "字典"
+            },
+            {
+              "label": "D",
+              "text": "字符串"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-02",
+          "answer": [
+            "D"
+          ],
+          "explanation": "字典的键只能是不可变类型，比如元组、字符串。"
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 下面哪一个方法可以返回字典的\"(键, 值)\"形式？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "keys()"
+            },
+            {
+              "label": "B",
+              "text": "values()"
+            },
+            {
+              "label": "C",
+              "text": "items()"
+            },
+            {
+              "label": "D",
+              "text": "get()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-03",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": "在下面选项中，不能用于创建一个字典的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "d = {}"
+            },
+            {
+              "label": "B",
+              "text": "d = {1: 2}"
+            },
+            {
+              "label": "C",
+              "text": "d = {(3, 4): \\'red\\'}"
+            },
+            {
+              "label": "D",
+              "text": "d = {\\[3, 4\\]: \\'red\\'}"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-04",
+          "answer": [
+            "D"
+          ],
+          "explanation": "字典的键只能是一个不可变的数据类型。在Python中，不可变的数据类型有：数字、字符串、元组，而可变的数据类型有：列表、字典、集合。"
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 在Python中，求交集的运算符是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "&"
+            },
+            {
+              "label": "B",
+              "text": "\\|"
+            },
+            {
+              "label": "C",
+              "text": "-"
+            },
+            {
+              "label": "D",
+              "text": "and"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-05",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 下面说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "除了字典类型之外，其他类型对象都可以用于布尔测试"
+            },
+            {
+              "label": "B",
+              "text": "空字符串的布尔值是False"
+            },
+            {
+              "label": "C",
+              "text": "空列表的布尔值是False"
+            },
+            {
+              "label": "D",
+              "text": "非0的任何数字的布尔值是True"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-06",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": "下面有关字典和集合的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "可以使用大括号\"{}\"来定义一个空字典"
+            },
+            {
+              "label": "B",
+              "text": "可以使用大括号\"{}\"来定义一个空集合"
+            },
+            {
+              "label": "C",
+              "text": "可以使用下标的方式来获取字典或集合某一项的值"
+            },
+            {
+              "label": "D",
+              "text": "字典中可以有相同的键（key）"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-07",
+          "answer": [
+            "A"
+          ],
+          "explanation": "由于\"{}\"已经用于定义一个空字典了，所以想要定义一个空集合，我们应该使用\"set()\"来实现。"
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": ". 下面关于字典的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "字典中的值必须是不可变类型"
+            },
+            {
+              "label": "B",
+              "text": "字典中的键可以是一个字典"
+            },
+            {
+              "label": "C",
+              "text": "集合可以作为字典的值"
+            },
+            {
+              "label": "D",
+              "text": "字典可以有重复的值"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-08",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": ". 下面关于pop()方法的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "集合的pop()方法是随机删除一个元素"
+            },
+            {
+              "label": "B",
+              "text": "假设x为列表对象，那么x.pop()和x.pop(-1)是等价的"
+            },
+            {
+              "label": "C",
+              "text": "del命令和pop命令删除列表元素的方式相同"
+            },
+            {
+              "label": "D",
+              "text": "列表的pop()方法可以根据\"值\"来删除元素"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-09",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": ". 如果d={\\'a\\': {\\'b\\': \\[2, 3\\]}, \\'c\\': \\[4,5\\]}，如何取出其中的数值3？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "d\\[\\'a\\'\\]\\[\\'b\\'\\]"
+            },
+            {
+              "label": "B",
+              "text": "d\\[\\'a\\'\\]\\[\\'b\\'\\]\\[0\\]"
+            },
+            {
+              "label": "C",
+              "text": "d\\[\\'a\\'\\]\\[\\'b\\'\\]\\[1\\]"
+            },
+            {
+              "label": "D",
+              "text": "d\\[\\'a\\'\\]\\[\\'b\\'\\]\\[2\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-10",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": ". 假设有d1和d2两个字典，执行操作d1.update(d2)后，下列说法正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "d1的内容被更新，d2不变"
+            },
+            {
+              "label": "B",
+              "text": "d2的内容被更新，d1不变"
+            },
+            {
+              "label": "C",
+              "text": "d1和d2的内容同时被更新"
+            },
+            {
+              "label": "D",
+              "text": "d1和d2的内容都不会改变"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-11",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的运行结果是（ ）。\n\nstudent = {\\'name\\': \\'Jack\\', gender: \\'male\\', age: 18}\n\nprint(len(student))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "6"
+            },
+            {
+              "label": "C",
+              "text": "9"
+            },
+            {
+              "label": "D",
+              "text": "12"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-12",
+          "answer": [
+            "A"
+          ],
+          "explanation": "len()函数统计的是\"键值对\"的个数，这里只有3个键值对，所以结果就是3。"
+        },
+        {
+          "number": 13,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nx = dict.fromkeys(\\'abcdca\\', 10)\n\nprint(len(x))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "6"
+            },
+            {
+              "label": "C",
+              "text": "4"
+            },
+            {
+              "label": "D",
+              "text": "1"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-13",
+          "answer": [
+            "C"
+          ],
+          "explanation": "dict.fromkeys(\\'abcdca\\', 10)的值为{\\'a\\': 10, \\'b\\': 10, \\'c\\': 10, \\'d\\': 10}，此时len(x)的值为4。"
+        },
+        {
+          "number": 14,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nx = {i for i in \\'aa12bb34cc56\\' if i.isalpha()}\n\nprint(len(x))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "4"
+            },
+            {
+              "label": "C",
+              "text": "5"
+            },
+            {
+              "label": "D",
+              "text": "6"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-14",
+          "answer": [
+            "A"
+          ],
+          "explanation": "这里使用了集合推导式的语法，x的值最终为{\\'a\\', \\'b\\', \\'c\\'}，因此len(x)的值为3。"
+        },
+        {
+          "number": 15,
+          "type": "single_choice",
+          "stem": ". 下列for语句中，放在in运算符后面的xxx不能是哪一个？（ ）\n\nfor item in xxx:\n\nprint(item)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "set(\\'str\\')"
+            },
+            {
+              "label": "B",
+              "text": "(1)"
+            },
+            {
+              "label": "C",
+              "text": "\\[1, 2, 3\\]"
+            },
+            {
+              "label": "D",
+              "text": "range(0, 10, 5)"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch04-si-15",
+          "answer": [
+            "B"
+          ],
+          "explanation": "A中，set(\\'str\\')返回的值是{\\'s\\', \\'t\\', \\'r\\'}。\n\nB中，(1)的值是数字1，而不是一个元组，所以无法使用in运算符对其进行操作。"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 字典可以作为集合的元素。",
+          "id": "ch04-tr-01",
+          "answer": [
+            "{1, 2, 3, 4, 5}",
+            "{3}",
+            "{1, 2}"
+          ],
+          "explanation": "Python中的集合，使用\"\\|\"求并集，使用\"&\"求交集，使用\"-\"求差集。"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 集合的元素可以是列表。",
+          "id": "ch04-tr-02",
+          "answer": [
+            "2\\] = 3之后，x的值为 [{1: 2, 2: 3}"
+          ],
+          "explanation": "x是一个字典，这里是给字典添加新的键值对。"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 集合可以作为元组的元素。",
+          "id": "ch04-tr-03",
+          "answer": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 集合可以作为字典的键。",
+          "id": "ch04-tr-04",
+          "answer": [
+            "6"
+          ],
+          "explanation": "x.keys()获取的是x所有的键，所以sum(x.keys(()等价于sum(1, 2, 3)，也就是值为6。"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 成员运算符in作用于集合时，会比作用于列表时快得多。",
+          "id": "ch04-tr-05",
+          "answer": [
+            "\\[\\'a\\', \\'b\\', \\'c\\'\\]"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "true_false",
+          "stem": ". 删除列表中重复元素最简单的方法是将其转换为集合后再重新转换为列表。",
+          "id": "ch04-tr-06",
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "true_false",
+          "stem": ". 无法删除集合中指定位置的元素，只能删除特定值的元素。",
+          "id": "ch04-tr-07",
+          "answer": [
+            "1, 1, 2, 3, 3, 4\\])的值为 [{1, 2, 3, 4}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". 表达式 {1, 2, 3} \\| {3, 4, 5} 的值为 ，表达式 {1, 2, 3} & {3, 4, 5} 的值为 ，表达式 {1, 2, 3} - {3, 4, 5}的值为 。",
+          "id": "ch04-fi-01",
+          "answer": [
+            "{1, 2, 3, 4, 5}",
+            "{3}",
+            "{1, 2}"
+          ],
+          "explanation": "Python中的集合，使用\"\\|\"求并集，使用\"&\"求交集，使用\"-\"求差集。"
+        },
+        {
+          "number": 2,
+          "type": "fill_blank",
+          "stem": ". 已知x = {1: 2}，那么执行语句x\\[2\\] = 3之后，x的值为 。",
+          "id": "ch04-fi-02",
+          "answer": [
+            "2\\] = 3之后，x的值为 [{1: 2, 2: 3}"
+          ],
+          "explanation": "x是一个字典，这里是给字典添加新的键值对。"
+        },
+        {
+          "number": 3,
+          "type": "fill_blank",
+          "stem": ". 表达式type({}) == dict的值为 ，表达式type({}) == set的值为 。",
+          "id": "ch04-fi-03",
+          "answer": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "fill_blank",
+          "stem": ". 已知x = {1: 7, 2: 8, 3: 9}，那么表达式sum(x.keys())的值为 。",
+          "id": "ch04-fi-04",
+          "answer": [
+            "6"
+          ],
+          "explanation": "x.keys()获取的是x所有的键，所以sum(x.keys(()等价于sum(1, 2, 3)，也就是值为6。"
+        },
+        {
+          "number": 5,
+          "type": "fill_blank",
+          "stem": ". 表达式list({3:\\'a\\',8:\\'b\\',5:\\'c\\'}.values())的值为 。",
+          "id": "ch04-fi-05",
+          "answer": [
+            "\\[\\'a\\', \\'b\\', \\'c\\'\\]"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "fill_blank",
+          "stem": ". 已知x = {\\'a\\': \\'b\\', \\'c\\': \\'d\\'}，那么表达式\\'a\\' in x的值为 。",
+          "id": "ch04-fi-06",
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "fill_blank",
+          "stem": ". 表达式set(\\[1, 1, 2, 3, 3, 4\\])的值为 。",
+          "id": "ch04-fi-07",
+          "answer": [
+            "1, 1, 2, 3, 3, 4\\])的值为 [{1, 2, 3, 4}"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "fill_blank",
+          "stem": ". 在Python的基本数据类型中，可变类型有 ，不可变类型有 。",
+          "id": "ch04-fi-08",
+          "answer": [
+            "列表、字典、集合",
+            "数字、字符串、元组"
+          ]
+        },
+        {
+          "number": 9,
+          "type": "fill_blank",
+          "stem": ". 在Python字典中，多个元素之间使用 隔开，每个元素的\"键\"与\"值\"之间使用 分隔开。",
+          "id": "ch04-fi-09",
+          "answer": [
+            "英文逗号（,）",
+            "英文冒号（:）"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "fill_blank",
+          "stem": ". 表达式set(\\[1, 2, 2, 3\\]) == {1, 2, 3}的值为 。",
+          "id": "ch04-fi-10",
+          "answer": [
+            "1, 2, 2, 3\\]) == {1, 2, 3}的值为 [True"
+          ],
+          "explanation": "函数set()可以将一个序列转换为一个集合。"
+        },
+        {
+          "number": 11,
+          "type": "fill_blank",
+          "stem": ". 表达式{} == None的值为 。",
+          "id": "ch04-fi-11",
+          "answer": [
+            "False"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "fill_blank",
+          "stem": ". 已知x = {ch for ch in \\'AaAABbBBC\\' if ch.isupper()}，则表达式len(x)的值为 。",
+          "id": "ch04-fi-12",
+          "answer": [
+            "3"
+          ],
+          "explanation": "这里使用了集合推导式的语法，可以得到x的值为{\\'A\\', \\'B\\', \\'C\\'}，则表达式len(x)的值为3。"
+        },
+        {
+          "number": 13,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[1, 2, 3\\]，那么表达式not(set(x \\* 100) & set(x))的值为 。",
+          "id": "ch04-fi-13",
+          "answer": [
+            "1, 2, 3\\]，那么表达式not(set(x \\* 100) & set(x))的值为 [False"
+          ],
+          "explanation": "set(x \\* 100) & set(x)其实是对set(x \\* 100)和set(x)这两个集合求交集，返回值为{1, 2, 3}，然后not {1, 2, 3}的值就是False。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": "请写出这5种类型数据的表示方法：空列表、空元组、空字符串、空字典、空集合。\n\n答案：\n\n（1）空列表：\\[\\]\n\n（2）空元组：()\n\n（3）空字符串：\\'\\'\n\n（4）空字典：{}\n\n（5）空集合：set",
+          "answer": "（1）空列表：\\[\\]\n\n（2）空元组：()\n\n（3）空字符串：\\'\\'\n\n（4）空字典：{}\n\n（5）空集合：set()",
+          "id": "ch04-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": "根据下面提供的两个列表来构成一个字典items，以列表keys中的元素为\"键\"，然后以列表values中对应位置的元素为\"值\"。\n\nkeys = \\[\\'a\\', \\'b\\', \\'c\\', \\'d\\', \\'e\\'\\]\n\nvalues = \\[10, 20, 30, 40, 50\\]\n\n答案：\n\nkeys = \\[\\'a\\', \\'b\\', \\'c\\', \\'d\\', \\'e\\'\\]\n\nvalues = \\[10, 20, 30, 40, 50\\]\n\nresult = {}\n\nfor i in range(5):\n\nresult\\[keys\\[i\\]\\] = values\\[i\\]\n\nprint(result)",
+          "answer": "keys = \\[\\'a\\', \\'b\\', \\'c\\', \\'d\\', \\'e\\'\\]\n\nvalues = \\[10, 20, 30, 40, 50\\]\n\nresult = {}\n\nfor i in range(5):\n\nresult\\[keys\\[i\\]\\] = values\\[i\\]\n\nprint(result)",
+          "id": "ch04-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 下面有一个列表，该列表的每一个元素都是一个字典。其中，该列表保存的是学生的基本信息。请编写一个Python程序，来获取最高分学生的信息。\n\nstudents = \\[\n\n{\\'name\\': \\'Jack\\', \\'age\\': 20, \\'score\\': 650},\n\n{\\'name\\': \\'Lucy\\', \\'age\\': 19, \\'score\\': 660},\n\n{\\'name\\': \\'Tony\\', \\'age\\': 21, \\'score\\': 635},\n\n{\\'name\\': \\'Lily\\', \\'age\\': 20, \\'score\\': 640},\n\n{\\'name\\': \\'John\\', \\'age\\': 19, \\'score\\': 625}\n\n\\]\n\n答案：\n\nstudents = \\[\n\n{\\'name\\': \\'Jack\\', \\'age\\': 20, \\'score\\': 650},\n\n{\\'name\\': \\'Lucy\\', \\'age\\': 19, \\'score\\': 660},\n\n{\\'name\\': \\'Tony\\', \\'age\\': 21, \\'score\\': 635},\n\n{\\'name\\': \\'Lily\\', \\'age\\': 20, \\'score\\': 640},\n\n{\\'name\\': \\'John\\', \\'age\\': 19, \\'score\\': 625}\n\n\\]\n\nmax = None\n\nresult = None\n\nfor student in students:\n\nif max == None:\n\nmax = student\\[\\'score\\'\\]\n\nresult = student\n\nif max \\< student\\[\\'score\\'\\]:\n\nmax = student\\[\\'score\\'\\]\n\nresult = student\n\nprint(result)",
+          "answer": "students = \\[\n\n{\\'name\\': \\'Jack\\', \\'age\\': 20, \\'score\\': 650},\n\n{\\'name\\': \\'Lucy\\', \\'age\\': 19, \\'score\\': 660},\n\n{\\'name\\': \\'Tony\\', \\'age\\': 21, \\'score\\': 635},\n\n{\\'name\\': \\'Lily\\', \\'age\\': 20, \\'score\\': 640},\n\n{\\'name\\': \\'John\\', \\'age\\': 19, \\'score\\': 625}\n\n\\]\n\nmax = None\n\nresult = None\n\nfor student in students:\n\nif max == None:\n\nmax = student\\[\\'score\\'\\]\n\nresult = student\n\nif max \\< student\\[\\'score\\'\\]:\n\nmax = student\\[\\'score\\'\\]\n\nresult = student\n\nprint(result)",
+          "id": "ch04-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 有一个字符串\\'No pain, no gain.\\'，请统计每一个英文字母出现的次数（不区分大小写），并且把结果存放到一个字典中。\n\n答案：\n\n注意这里不区分大小写，并且统计的是英文字母，不包括空格、句号等。\n\n实现代码如下：\n\ns = \\'No pain, no gain.\\'\n\ns = s.lower()\n\nletters = {}\n\nfor char in s:\n\n\\# 如果不是空格，并且不是句号\n\nif char != \\' \\' and char != \\'.\\':\n\n\\# 如果当前字母不存在于字典的键中，就增加一项，并且设置其值为1\n\nif char not in letters.keys():\n\nletters\\[char\\] = 1\n\n\\# 如果当前字母存在于字典的键中，就将其值加1\n\nelse:\n\nletters\\[char\\] += 1\n\nprint(letters)",
+          "answer": "**\n\n注意这里不区分大小写，并且统计的是英文字母，不包括空格、句号等。\n\n**实现代码如下：**\n\ns = \\'No pain, no gain.\\'\n\ns = s.lower()\n\nletters = {}\n\nfor char in s:\n\n\\# 如果不是空格，并且不是句号\n\nif char != \\' \\' and char != \\'.\\':\n\n\\# 如果当前字母不存在于字典的键中，就增加一项，并且设置其值为1\n\nif char not in letters.keys():\n\nletters\\[char\\] = 1\n\n\\# 如果当前字母存在于字典的键中，就将其值加1\n\nelse:\n\nletters\\[char\\] += 1\n\nprint(letters)",
+          "id": "ch04-co-04"
+        },
+        {
+          "number": 5,
+          "type": "coding",
+          "stem": ". 表5-1是一个学生成绩表，要求使用列表内嵌字典（外层是列表、内层是字典）的形式来表示该表数据，然后求出每门课的平均成绩（只能使用一个for循环）。\n\n表5-1 学生成绩表\n\n  -------------------------------------------------------------------------\n  sno        name        chinese     math     english\n  -------------- --------------- --------------- ------------ -------------\n  1              Jack            90              100          95\n\n  2              Lucy            100             90           90\n\n  3              Tony            95              95           80\n\n  4              Lily            95              90           80\n\n  5              Jim             95              100          80\n  -------------------------------------------------------------------------\n\n答案：\n\ngrade = \\[\n\n{\\'sno\\': 1, \\'name\\': \\'Jack\\', \\'chinese\\': 90, \\'math\\': 100, \\'english\\': 95},\n\n{\\'sno\\': 2, \\'name\\': \\'Lucy\\', \\'chinese\\': 100, \\'math\\': 90, \\'english\\': 90},\n\n{\\'sno\\': 3, \\'name\\': \\'Tony\\', \\'chinese\\': 95, \\'math\\': 95, \\'english\\': 80},\n\n{\\'sno\\': 4, \\'name\\': \\'Lily\\', \\'chinese\\': 95, \\'math\\': 90, \\'english\\': 80},\n\n{\\'sno\\': 5, \\'name\\': \\'Jim\\', \\'chinese\\': 95, \\'math\\': 100, \\'english\\': 80}\n\n\\]\n\nchinese_sum = 0\n\nmath_sum = 0\n\nenglish_sum = 0\n\nfor item in grade:\n\nchinese_sum += item\\[\\'chinese\\'\\]\n\nmath_sum += item\\[\\'math\\'\\]\n\nenglish_sum += item\\[\\'english\\'\\]\n\nchinese_avg = chinese_sum / 5\n\nmath_avg = math_sum / 5\n\nenglish_avg = english_sum / 5\n\nprint(\\'语文平均分：\\', chinese_avg)\n\nprint(\\'数学平均分：\\', math_avg)\n\nprint(\\'英语平均分：\\', english_avg)",
+          "answer": "grade = \\[\n\n{\\'sno\\': 1, \\'name\\': \\'Jack\\', \\'chinese\\': 90, \\'math\\': 100, \\'english\\': 95},\n\n{\\'sno\\': 2, \\'name\\': \\'Lucy\\', \\'chinese\\': 100, \\'math\\': 90, \\'english\\': 90},\n\n{\\'sno\\': 3, \\'name\\': \\'Tony\\', \\'chinese\\': 95, \\'math\\': 95, \\'english\\': 80},\n\n{\\'sno\\': 4, \\'name\\': \\'Lily\\', \\'chinese\\': 95, \\'math\\': 90, \\'english\\': 80},\n\n{\\'sno\\': 5, \\'name\\': \\'Jim\\', \\'chinese\\': 95, \\'math\\': 100, \\'english\\': 80}\n\n\\]\n\nchinese_sum = 0\n\nmath_sum = 0\n\nenglish_sum = 0\n\nfor item in grade:\n\nchinese_sum += item\\[\\'chinese\\'\\]\n\nmath_sum += item\\[\\'math\\'\\]\n\nenglish_sum += item\\[\\'english\\'\\]\n\nchinese_avg = chinese_sum / 5\n\nmath_avg = math_sum / 5\n\nenglish_avg = english_sum / 5\n\nprint(\\'语文平均分：\\', chinese_avg)\n\nprint(\\'数学平均分：\\', math_avg)\n\nprint(\\'英语平均分：\\', english_avg)",
+          "id": "ch04-co-05"
+        }
+      ]
+    }
+  ]
+}

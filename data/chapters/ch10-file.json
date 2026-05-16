@@ -1,0 +1,354 @@
+{
+  "id": "ch10",
+  "title": "文件",
+  "order": 10,
+  "total_questions": 24,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". 有一个第三方模块seaborn，如何在终端中安装它？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "install seaborn"
+            },
+            {
+              "label": "B",
+              "text": "pip install seaborn"
+            },
+            {
+              "label": "C",
+              "text": "uninstall seaborn"
+            },
+            {
+              "label": "D",
+              "text": "pip seaborn"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-01",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 在读写文件之前，必须通过以下那个方法来创建文件对象？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "create()"
+            },
+            {
+              "label": "B",
+              "text": "file()"
+            },
+            {
+              "label": "C",
+              "text": "folder()"
+            },
+            {
+              "label": "D",
+              "text": "open()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-02",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 下列选项中，与Python中的文件操作无关的函数是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "open()"
+            },
+            {
+              "label": "B",
+              "text": "load()"
+            },
+            {
+              "label": "C",
+              "text": "read()"
+            },
+            {
+              "label": "D",
+              "text": "write()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-03",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 如果想要以追加的方式来写入文件，open()函数应该使用（ ）模式",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'r\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'w\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'a\\'"
+            },
+            {
+              "label": "D",
+              "text": "\\'rw\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-04",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 如果想要对文件进行压缩操作，我们可以使用（ ）模块来实现。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "os"
+            },
+            {
+              "label": "B",
+              "text": "shutil"
+            },
+            {
+              "label": "C",
+              "text": "send2trash"
+            },
+            {
+              "label": "D",
+              "text": "zipfile"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-05",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 如果想要把一个文件夹中所有的文件遍历出来，我们可以使用os模块的（ ）方法。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "getcwd()"
+            },
+            {
+              "label": "B",
+              "text": "chdir()"
+            },
+            {
+              "label": "C",
+              "text": "listdir()"
+            },
+            {
+              "label": "D",
+              "text": "walk()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-06",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": ". 下面有关读取文件的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "read()返回的是一个字符串，readlines返回的是一个列表"
+            },
+            {
+              "label": "B",
+              "text": "open()函数可以打开一个Excel文件"
+            },
+            {
+              "label": "C",
+              "text": "文件的路径可以使用相对路径，也可以使用绝对路径"
+            },
+            {
+              "label": "D",
+              "text": "想要读取中文文本，需要给open()函数加上encoding=\\'utf-8\\'参数"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch10-si-07",
+          "answer": [
+            "B"
+          ],
+          "explanation": "B中，open()函数只能打开纯文本文件，比如TXT、CSV、JSON等。但是不能打开二进制文件，其中Word、Excel、PDF等就是二进制文件。"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 安装 Python 扩展库时只能使用pip工具在线安装，如果安装不成功就没有别的办法了。",
+          "id": "ch10-tr-01",
+          "answer": "false",
+          "explanation": "如果使用pip工具无法安装，我们还可以通过下载普通软件的方式来下载相应的包，然后将其放到特定目录中，比如Python安装目录下的\"Lib\\\\site-packages\"子目录。"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". Python的主程序代码python.exe属于二进制文件。",
+          "id": "ch10-tr-02",
+          "answer": "true"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 使用普通文本编辑器软件也可以正常查看二进制文件的内容。",
+          "id": "ch10-tr-03",
+          "answer": "false"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 二进制文件也可以使用记事本或其他文本编辑器打开，但是一般来说无法正常查看其内容。",
+          "id": "ch10-tr-04",
+          "answer": "true"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 可以使用open(\\'file1\\', \\'r)来打开文件并进行修改。",
+          "id": "ch10-tr-05",
+          "answer": "false"
+        },
+        {
+          "number": 6,
+          "type": "true_false",
+          "stem": ". 以写模式打开的文件无法进行读操作。",
+          "id": "ch10-tr-06",
+          "answer": "true"
+        },
+        {
+          "number": 7,
+          "type": "true_false",
+          "stem": ". os模块的rmdir()函数可以删除非空目录。",
+          "id": "ch10-tr-07",
+          "answer": "false"
+        },
+        {
+          "number": 8,
+          "type": "true_false",
+          "stem": ". os模块中的remove()函数可以删除带有只读属性的文件。",
+          "id": "ch10-tr-08",
+          "answer": "false"
+        },
+        {
+          "number": 9,
+          "type": "true_false",
+          "stem": ". 标准库pathlib中用来判断路径是否为文件夹的方法是is_file()。",
+          "id": "ch10-tr-09",
+          "answer": "false",
+          "explanation": "判断是否为文件夹使用的是is_dir()，而不是is_file()。"
+        },
+        {
+          "number": 10,
+          "type": "true_false",
+          "stem": ". 对文件进行读写操作之后，必须显式关闭文件以确保所有内容都得到保存。",
+          "id": "ch10-tr-10",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、问答题",
+      "type": "short_answer",
+      "questions": [
+        {
+          "number": 1,
+          "type": "short_answer",
+          "stem": ". 请简述一下read()、readline()和readlines()这3个方法之间的区别是什么？",
+          "id": "ch10-sh-01",
+          "answer": "（1）read()方法是一次性从文本文件中读取所有的内容并返回。\n\n（2）readline()方法是从文本文件中读取一行内容并返回。\n\n（3）readlines()方法是把文本文件中的每行文本作为一个字符串存入一个列表，有多少行文本，列表就有多少个元素，最后把该列表作为结果返回。"
+        },
+        {
+          "number": 2,
+          "type": "short_answer",
+          "stem": ". 请分别写出以读模式、写模式和追加模式打开文件的语法，其中文件路径为D:\\\\file.txt。",
+          "id": "ch10-sh-02",
+          "answer": "注意路径应该使用原始字符串，也就是前面加上\"r\"或\"R\"。\n\n（1）读模式：open(r\\'D:\\\\file.txt\\', \\'r\\')\n\n（2）写模式：open(r\\'D:\\\\file.txt\\', \\'w\\')\n\n（3）追加模式：open(r\\'D:\\\\file.txt\\', \\'a\\')"
+        },
+        {
+          "number": 3,
+          "type": "short_answer",
+          "stem": ". 请简述一下使用with语句在打开文件时都做了什么？",
+          "id": "ch10-sh-03",
+          "answer": "打开文件时会出现一些异常情况，如果使用常规的file.open()写法，那么需要使用try-except-finally来做异常判断。并且文件最终不管遇到什么情况，都要在finally子句中使用file.close()关闭文件。如果是使用with语句来打开文件，它默认实现了finally子句中的file.close()。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": ". 编写一个程序，往D盘根目录创建一个文件test.txt，并且向该文件写入字符串\\'hello world\\'。\n\n答案：\n\nmypath = r\\'D:\\\\test.txt\\'\n\nfile = open(mypath, \\'w\\', encoding=\\'utf-8\\')\n\nfile.write(\\'hello world\\')\n\nfile.close",
+          "answer": "mypath = r\\'D:\\\\test.txt\\'\n\nfile = open(mypath, \\'w\\', encoding=\\'utf-8\\')\n\nfile.write(\\'hello world\\')\n\nfile.close()",
+          "id": "ch10-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 有一个文件a.txt，该文件中的内容如下所示。\n\nid,name,gender,age,company\n\n1,Bill Gates,male,66,Microsoft\n\n2,Mark Zuckerberg,male,37,Facebook\n\n3,Tim Cook,male,61,Apple\n\n4,Elon Musk,male,50,Tesla\n\n5,Larry Page,male,48,Goole\n\n请使用文件操作的方式，把数据存到一个列表founders中去，该列表每一个元素是一个字典，格式如下所示。最后再把该列表存到文件b.txt中去。\n\n\\[\n\n{\\'id\\': 1, \\'name\\': \\'Bill Gates\\', \\'gender\\': \\'male\\', \\'age\\': 66, \\'company\\': \\'Microsoft\\'},\n\n{\\'id\\': 2, \\'name\\': \\'Mark Zuckerberg\\', \\'gender\\': \\'male\\', \\'age\\': 37, \\'company\\': \\'Facebook\\'},\n\n{\\'id\\': 3, \\'name\\': \\'Tim Cook\\', \\'gender\\': \\'male\\', \\'age\\': 61, \\'company\\': \\'Apple\\'},\n\n{\\'id\\': 4, \\'name\\': \\'Elon Musk\\', \\'gender\\': \\'male\\', \\'age\\': 50, \\'company\\': \\'Tesla\\'},\n\n{\\'id\\': 5, \\'name\\': \\'Larry Page\\', \\'gender\\': \\'male\\', \\'age\\': 48, \\'company\\': \\'Google\\'},\n\n\\]\n\n答案：\n\nimport os\n\n\\# 打开文件\n\nafile = open(r\\'a.txt\\', \\'r\\', encoding=\\'utf-8\\')\n\nbfile = open(r\\'b.txt\\', \\'w\\', encoding=\\'utf-8\\')\n\n\\# 读取a.txt\n\nlines = afile.readlines()\n\n\\# 获取第一行文本，记录下来以作为字典的键\n\ntitles = lines\\[0\\].strip(\\'\\\\n\\').split(\\',\\')\n\n\\# 删除第一行文本\n\ndel lines\\[0\\]\n\n\\# 定义列表，保存结果\n\nfouders = \\[\\]\n\n\\# 遍历列表\n\nfor line in lines:\n\nitems = line.strip(\\'\\\\n\\').split(\\',\\')\n\nd = {}\n\nfor i in range(len(titles)):\n\nd\\[titles\\[i\\]\\] = items\\[i\\]\n\nfouders.append(d)\n\n\\# 将内容输出到b.txt\n\nbfile.write(str(fouders))\n\n\\# 关闭文件\n\nafile.close()\n\nbfile.close",
+          "answer": "import os\n\n\\# 打开文件\n\nafile = open(r\\'a.txt\\', \\'r\\', encoding=\\'utf-8\\')\n\nbfile = open(r\\'b.txt\\', \\'w\\', encoding=\\'utf-8\\')\n\n\\# 读取a.txt\n\nlines = afile.readlines()\n\n\\# 获取第一行文本，记录下来以作为字典的键\n\ntitles = lines\\[0\\].strip(\\'\\\\n\\').split(\\',\\')\n\n\\# 删除第一行文本\n\ndel lines\\[0\\]\n\n\\# 定义列表，保存结果\n\nfouders = \\[\\]\n\n\\# 遍历列表\n\nfor line in lines:\n\nitems = line.strip(\\'\\\\n\\').split(\\',\\')\n\nd = {}\n\nfor i in range(len(titles)):\n\nd\\[titles\\[i\\]\\] = items\\[i\\]\n\nfouders.append(d)\n\n\\# 将内容输出到b.txt\n\nbfile.write(str(fouders))\n\n\\# 关闭文件\n\nafile.close()\n\nbfile.close()",
+          "id": "ch10-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 如果当前项目下有一个data文件夹，该文件夹中有两个文本文件，一个是score.txt，如图10-1所示。另一个是level.txt，如图10-2所示。其中，score.txt保存的是学生的学号以及对应的语文、数学、英语三科成绩。level.txt是一个空文件。其中：\n\n·如果平均分≥85，则表示\"优秀\"。\n\n·如果平均分＜85并且≥75，则表示\"良好\"。\n\n·如果平均分＜75并且≥60，则表示\"及格\"。\n\n·如果平均分＜60，则表示\"不及格\"。\n\n要求：从score.txt文件中读取学生成绩，计算平均分，然后将判定等级写入level.txt文件。\n\n![](media/image1.png){width=\"3.533639545056868in\" height=\"2.4668799212598427in\"}\n\n图10-1 score.txt\n\n![](media/image2.png){width=\"3.533639545056868in\" height=\"2.441877734033246in\"}\n\n图10-2 level.txt\n\n实现代码如下：\n\nimport os\n\n\\# 打开文件\n\nscorefile = open(r\\'data\\\\score.txt\\', \\'r\\', encoding=\\'utf-8\\')\n\nlevelfile = open(r\\'data\\\\level.txt\\', \\'a\\', encoding=\\'utf-8\\')\n\n\\# 读取文件\n\nlines = scorefile.readlines()\n\n\\# 删除第一行文本\n\ndel lines\\[0\\]\n\n\\# 遍历列表\n\nfor line in lines:\n\nscores = line.split()\n\n\\# 计算平均分\n\naverage = (float(scores\\[1\\]) + float(scores\\[2\\]) + float(scores\\[3\\])) / 3\n\n\\# 判断等级\n\nif average \\>= 85:\n\nlevel = \\'优秀\\'\n\nelif average \\>= 75:\n\nlevel = \\'良好\\'\n\nelif average \\>= 60:\n\nlevel = \\'及格\\'\n\nelse:\n\nlevel = \\'不及格\\'\n\n\\# 将内容输出到level.txt\n\nlevelfile.write(scores\\[0\\] + \\'：\\' + level + \\'\\\\n\\')\n\n\\# 关闭文件\n\nscorefile.close()\n\nlevelfile.close",
+          "answer": "",
+          "id": "ch10-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 在当前项目下的img文件夹中有很多图片，如图10-3所示。请编写一个程序来修改这些图片名，其中图片的名字是5位随机\"数字+字母\"。\n\n![](media/image3.png){width=\"5.192116141732283in\" height=\"3.8003291776027996in\"}\n\n图10-3\n\n答案：\n\nimport random\n\nimport os\n\n\\# 定义函数，生成随机字符\n\ndef get_random_code():\n\ns = \\'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890\\'\n\nletters = random.sample(s, 5)\n\ncodes = \\'\\'.join(letters)\n\nreturn codes\n\n\\# 文件操作\n\nimgs = os.listdir(r\\'img\\')\n\nfor i in range(len(imgs)):\n\noldname = os.getcwd() +\\'\\\\\\\\img\\\\\\\\\\' + imgs\\[i\\]\n\nnewname = os.getcwd() +\\'\\\\\\\\img\\\\\\\\\\' + get_random_code() + \\'.jpg\\'\n\nos.rename(oldname, newname)",
+          "answer": "**\n\nimport random\n\nimport os\n\n\\# 定义函数，生成随机字符\n\ndef get_random_code():\n\ns = \\'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890\\'\n\nletters = random.sample(s, 5)\n\ncodes = \\'\\'.join(letters)\n\nreturn codes\n\n\\# 文件操作\n\nimgs = os.listdir(r\\'img\\')\n\nfor i in range(len(imgs)):\n\noldname = os.getcwd() +\\'\\\\\\\\img\\\\\\\\\\' + imgs\\[i\\]\n\nnewname = os.getcwd() +\\'\\\\\\\\img\\\\\\\\\\' + get_random_code() + \\'.jpg\\'\n\nos.rename(oldname, newname)",
+          "id": "ch10-co-04"
+        }
+      ]
+    }
+  ]
+}

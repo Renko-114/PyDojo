@@ -1,0 +1,790 @@
+{
+  "id": "ch05",
+  "title": "流程控制",
+  "order": 5,
+  "total_questions": 41,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". 小莫同学想要利用 Python 来编写一道程序，以获取\"1 + 2 + 3 + ... + 100\"的和并输出结果。那么小莫同学在编写程序的过程中可能不会用到哪些语句？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "赋值语句"
+            },
+            {
+              "label": "B",
+              "text": "循环语句"
+            },
+            {
+              "label": "C",
+              "text": "条件语句"
+            },
+            {
+              "label": "D",
+              "text": "输出语句"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-01",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 如果想要使用Python来表示\"x属于区间\\[a, b)\"，正确的写法是（ ）。（选2项）",
+          "choices": [
+            {
+              "label": "A",
+              "text": "a \\<= x and x \\< b"
+            },
+            {
+              "label": "B",
+              "text": "a \\<= x or x \\< b"
+            },
+            {
+              "label": "C",
+              "text": "a \\< x and x \\<= b"
+            },
+            {
+              "label": "D",
+              "text": "a \\<= x \\< b"
+            }
+          ],
+          "is_multi_select": true,
+          "id": "ch05-si-02",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "explanation": "a \\<= x and x \\< b和a \\<= x \\< b是两种等价的写法。"
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 与x \\> y and y \\> z语句等价的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "x \\> y \\> z"
+            },
+            {
+              "label": "B",
+              "text": "not x \\< y or not y \\< z"
+            },
+            {
+              "label": "C",
+              "text": "not x \\< y or y \\< z"
+            },
+            {
+              "label": "D",
+              "text": "x \\> y or not y \\< z"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-03",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 下面表达式中，值为True的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 \\< 2 \\< 3"
+            },
+            {
+              "label": "B",
+              "text": "2 != 5"
+            },
+            {
+              "label": "C",
+              "text": "5 \\< 5"
+            },
+            {
+              "label": "D",
+              "text": "1 and 5 == 0"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-04",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 下列表达式中，值为True的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 \\*\\*3 \\< 2 \\* 3"
+            },
+            {
+              "label": "B",
+              "text": "3 \\> 2 \\> 2"
+            },
+            {
+              "label": "C",
+              "text": "1 == 1 and 2 != 1"
+            },
+            {
+              "label": "D",
+              "text": "not (1 == 1 and 0 != 1)"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-05",
+          "answer": [
+            "C"
+          ],
+          "explanation": "A中，2\\*\\*3的值为8，2\\*3的值为6，8\\<6返回False。\n\nB中，3\\>2\\>2等价于3\\>2 and 2\\>2，返回值为False。\n\nD中，1==1返回True，0!=1返回True，True and True返回True，但是前面有一个not，此时最终值为False。"
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 如果想要使用range()函数获取数字1\\~5，正确的写法是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "range(0, 5)"
+            },
+            {
+              "label": "B",
+              "text": "range(1, 5)"
+            },
+            {
+              "label": "C",
+              "text": "range(0, 6)"
+            },
+            {
+              "label": "D",
+              "text": "range(1, 6)"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-06",
+          "answer": [
+            "D"
+          ],
+          "explanation": "range(m, n)的取值范围为\\[m, n)，包含m但不包含n。"
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": ". （ ）语句的作用是提前结束本次循环，忽略之后的所有语句，并进入下一次循环。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "continue"
+            },
+            {
+              "label": "B",
+              "text": "break"
+            },
+            {
+              "label": "C",
+              "text": "exist"
+            },
+            {
+              "label": "D",
+              "text": "goto"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-07",
+          "answer": [
+            "A"
+          ],
+          "explanation": "continue结束的是本次循环，break结束的是本层循环（一层可以包含多次循环）。此外，Python这门语言是没有exist和goto这两种语句的。"
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": "下面有关循环结构的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "在实际开发中，我们应该尽量避免死循环"
+            },
+            {
+              "label": "B",
+              "text": "在for i in range(1, 10)这句代码中，循环次数为10次"
+            },
+            {
+              "label": "C",
+              "text": "while i == 1可以等价于while i == True"
+            },
+            {
+              "label": "D",
+              "text": "Python有两种循环结构，一种是while循环，另外一种是for循环"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-08",
+          "answer": [
+            "B"
+          ],
+          "explanation": "B中，range(1, 10)循环的范围为\\[1, 10)，也就是循环的次数为9次，而不是10次。"
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": "下面条件语句中，格式正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "if score \\> 60:"
+            },
+            {
+              "label": "B",
+              "text": "if score \\> 60:\n\nprint(\\'Pass!\\') print(\\'Pass!\\')\n\nelse: else:\n\nprint(\\'Fail!\\') print(\\'Fail!\\')"
+            },
+            {
+              "label": "C",
+              "text": "if score \\> 60:"
+            },
+            {
+              "label": "D",
+              "text": "if score \\> 60:\n\nprint(\\'Pass!\\') print(\\'Pass!\\')\n\nelse: else:\n\nprint(\\'Fail!\\') print(\\'Fail!\\')"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-09",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nprint(None == 0)\n\nprint(None == \\'\\')",
+          "choices": [
+            {
+              "label": "A",
+              "text": "True, True"
+            },
+            {
+              "label": "B",
+              "text": "True, False"
+            },
+            {
+              "label": "C",
+              "text": "False, False"
+            },
+            {
+              "label": "D",
+              "text": "False, True"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-10",
+          "answer": [
+            "C"
+          ],
+          "explanation": "需要注意的是，只有在if语句的条件中且当条件只有一个值时，Python才会将条件的空值视为False，而将其他值视为True。但如果使用了比较表达式，则无论是否在if条件中，还是在其他地方，Python都不会将其转换为真假值再比较。"
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码运行之后，a的值是（ ）。\n\na = 0\n\nb = 4\n\nif b \\> a:\n\na = 3 \\* b\n\nelse:\n\na = 10",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10"
+            },
+            {
+              "label": "B",
+              "text": "0"
+            },
+            {
+              "label": "C",
+              "text": "12"
+            },
+            {
+              "label": "D",
+              "text": "4"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-11",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\na = 20\n\nb = 10\n\nc = 30\n\nresult = 0\n\nif a \\> b:\n\nresult = a\n\nelse:\n\nresult = b\n\nif result \\< c:\n\nresult = c\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "10"
+            },
+            {
+              "label": "C",
+              "text": "20"
+            },
+            {
+              "label": "D",
+              "text": "30"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-12",
+          "answer": [
+            "D"
+          ],
+          "explanation": "这个例子实现的效果，其实就是获取a、b、c这3个中的最大值。"
+        },
+        {
+          "number": 13,
+          "type": "single_choice",
+          "stem": ". 小莫同学编写了出租车收费的Python程序，代码如下所示。如果要测试所有分支程序代码是否正确，以下测试数据中最恰当的一组是（ ）。\n\nn = float(input(\\'请输入行驶路程（公里）：\\'))\n\nif n \\<= 3:\n\nf = 10\n\nelif n \\<= 10:\n\nf = 10 + 2.5 \\* (n - 3)\n\nelse:\n\nf = 27.5 + 3.5 \\* (n - 10)\n\nprint(f)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3, 8"
+            },
+            {
+              "label": "B",
+              "text": "-1, 5, 12"
+            },
+            {
+              "label": "C",
+              "text": "1, 6, 20"
+            },
+            {
+              "label": "D",
+              "text": "3, 12, 20"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-13",
+          "answer": [
+            "C"
+          ],
+          "explanation": "选择结构有3个分支，范围分别是：(-∞, 3\\]、(3, 10\\]、(10, +∞)。\n\nA中，3个分支至少要有3个数据才能测试所有分支，这里只有2个数据，排除A。\n\nB中，数据存在负值，不符合实际情况，排除B。\n\nD中，3个范围只测试了2个范围，其中3可以测试(-∞, 3\\]，12、20可以测试(10, +∞)，排除D。"
+        },
+        {
+          "number": 14,
+          "type": "single_choice",
+          "stem": ". 下面这个Python程序段执行的循环次数是（ ）。\n\nk = 1\n\nwhile 1:\n\nk += 1",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1次"
+            },
+            {
+              "label": "B",
+              "text": "k次"
+            },
+            {
+              "label": "C",
+              "text": "无数次"
+            },
+            {
+              "label": "D",
+              "text": "存在语法错误，不能执行"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-14",
+          "answer": [
+            "C"
+          ],
+          "explanation": "while 1:等价于while True:，这是一个死循环，所以会执行无数次。"
+        },
+        {
+          "number": 15,
+          "type": "single_choice",
+          "stem": "如下的Python程序段运行之后，n的值为（ ）。\n\nn = 0\n\nwhile n \\< 50:\n\nn = (n + 2) \\* (n + 3)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "50"
+            },
+            {
+              "label": "C",
+              "text": "72"
+            },
+            {
+              "label": "D",
+              "text": "168"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-15",
+          "answer": [
+            "C"
+          ],
+          "explanation": "把n的值代进去，然后分析每一次循环n的值变化，直到退出循环即可。"
+        },
+        {
+          "number": 16,
+          "type": "single_choice",
+          "stem": "下面这段Python代码中，while循环执行的次数是（ ）。\n\ntotal = 0\n\ni = 1\n\nwhile i != 1:\n\ntotal += 1",
+          "choices": [
+            {
+              "label": "A",
+              "text": "一次也不执行"
+            },
+            {
+              "label": "B",
+              "text": "执行一次"
+            },
+            {
+              "label": "C",
+              "text": "无数次"
+            },
+            {
+              "label": "D",
+              "text": "有语法错，不能执行"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-16",
+          "answer": [
+            "A"
+          ],
+          "explanation": "由于i=1，所以i!=1返回False，因此while循环一次都没有执行。"
+        },
+        {
+          "number": 17,
+          "type": "single_choice",
+          "stem": "下面这段Python代码运行之后，变量n的值为（ ）。\n\nn = 8\n\nfor i in range(1, 100):\n\nn += 1\n\nprint(n)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "9"
+            },
+            {
+              "label": "B",
+              "text": "100"
+            },
+            {
+              "label": "C",
+              "text": "107"
+            },
+            {
+              "label": "D",
+              "text": "108"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-17",
+          "answer": [
+            "C"
+          ],
+          "explanation": "range(1, 100)循环的范围为：\\[1, 100)，也就是包含1但不包含100。所以上面其实就是让n加上99次1，也就是8+99=107。"
+        },
+        {
+          "number": 18,
+          "type": "single_choice",
+          "stem": ". 下面代码中，while循环执行的次数是（ ）。\n\nn = 1000\n\nwhile 1 \\< n:\n\nprint(n)\n\nn = n // 2",
+          "choices": [
+            {
+              "label": "A",
+              "text": "8"
+            },
+            {
+              "label": "B",
+              "text": "9"
+            },
+            {
+              "label": "C",
+              "text": "10"
+            },
+            {
+              "label": "D",
+              "text": "11"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-18",
+          "answer": [
+            "B"
+          ],
+          "explanation": "把n的值代进去，然后分析每一次循环n的值变化，直到退出循环即可。"
+        },
+        {
+          "number": 19,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\ntotal = 0\n\nfor i in range(1, 101):\n\ntotal += i\n\nif i == 50:\n\nprint(total)\n\nbreak\n\nelse:\n\nprint(1)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "1"
+            },
+            {
+              "label": "C",
+              "text": "1275"
+            },
+            {
+              "label": "D",
+              "text": "5050"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-19",
+          "answer": [
+            "C"
+          ],
+          "explanation": "else用在循环结构中时，只有当循环条件正常结束时，else子句中的代码才会执行。如果在循环结构中执行了break语句或发生了异常（即报错），else子句中的代码都不会执行。"
+        },
+        {
+          "number": 20,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\ntotal = 0\n\nfor i in range(10):\n\nif i % 5 == 0:\n\ncontinue\n\ntotal += i\n\nprint(total)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "55"
+            },
+            {
+              "label": "B",
+              "text": "50"
+            },
+            {
+              "label": "C",
+              "text": "40"
+            },
+            {
+              "label": "D",
+              "text": "10"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-20",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 21,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nn = 0\n\ns = 0\n\nwhile s \\<= 10:\n\nn += 3\n\ns += n\n\nprint(s)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "3"
+            },
+            {
+              "label": "C",
+              "text": "18"
+            },
+            {
+              "label": "D",
+              "text": "30"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch05-si-21",
+          "answer": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". pass语句仅起到占位符的作用，并不会做任何操作。",
+          "id": "ch05-tr-01",
+          "answer": "true"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 在编写多层循环时，为了提高运行效率，应尽量减少内循环中不必要的计算。",
+          "id": "ch05-tr-02",
+          "answer": "true"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 带有 else 子句的循环如果因为执行了 break 语句而退出的话，则会执行 else 子句中的代码。",
+          "id": "ch05-tr-03",
+          "answer": "false"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". Python的elif关键字是 和 这两个单词的缩写。",
+          "id": "ch05-fi-01",
+          "answer": [
+            "else",
+            "if"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "fill_blank",
+          "stem": ". 表达式3 and not 5的值为 。",
+          "id": "ch05-fi-02",
+          "answer": [
+            "False"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "fill_blank",
+          "stem": ". 表达式 5 if 5 \\> 6 else (6 if 3 \\> 2 else 5)的值为 。",
+          "id": "ch05-fi-03",
+          "answer": [
+            "6"
+          ],
+          "explanation": "这里其实是使用了两层条件运算，先判断里层的，再判断外层的即可。"
+        },
+        {
+          "number": 4,
+          "type": "fill_blank",
+          "stem": ". 表达式3 \\> 2 \\> 1的值为 。",
+          "id": "ch05-fi-04",
+          "answer": [
+            "True"
+          ],
+          "explanation": "3 \\> 2 \\> 1等价于3 \\> 2 and 2 \\> 1，因此返回值就是True。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": ". 下面有一个流程图，请写出对应的Python代码。其中a、b、c输入的是浮点数。\n\n![](media/image1.png){width=\"5.7625in\" height=\"5.801388888888889in\"}\n\n答案：\n\na = float(input(\\'请输入a的值：\\'))\n\nb = float(input(\\'请输入b的值：\\'))\n\nc = float(input(\\'请输入c的值：\\'))\n\nif c \\> a and c \\> b:\n\nprint(c)\n\nelse:\n\nif b \\> a:\n\nprint(b)\n\nelse:\n\nprint(a)",
+          "answer": "a = float(input(\\'请输入a的值：\\'))\n\nb = float(input(\\'请输入b的值：\\'))\n\nc = float(input(\\'请输入c的值：\\'))\n\nif c \\> a and c \\> b:\n\nprint(c)\n\nelse:\n\nif b \\> a:\n\nprint(b)\n\nelse:\n\nprint(a)",
+          "id": "ch05-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 请使用两种循环方式来计算1 + 2 + 3 + \\... + 100的值。\n\n方式1：while循环\n\ntotal = 0\n\ni = 1\n\nwhile i \\<= 100:\n\ntotal += i\n\ni = i + 1\n\nprint(total)\n\n方式2：for循环\n\ntotal = 0\n\nfor i in range(1, 101):\n\ntotal += i\n\ni = i + 1\n\nprint(total)",
+          "answer": "",
+          "id": "ch05-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 请计算1 - 3 + 5 - 7 + ... + 97 - 99的值。\n\n答案：\n\n1-3+5-7+...+97-99其实等价于：1+(-3)+5+(-7)+...+97+(-99)。第1个数是正的，第2个数是负的，第3个数是正的，第4个数是负的，以此类推。也就是说，我们只需要控制第偶数个数符号为负，然后进行累加就可以了。\n\n实现代码如下：\n\ntotal = 0\n\nfor i in range(1, 51):\n\nn = 2 \\* i - 1\n\n\\# 控制第偶数个数是负数\n\nif i % 2 == 0:\n\nn = -n\n\ntotal += n\n\nprint(total)",
+          "answer": "**\n\n1-3+5-7+...+97-99其实等价于：1+(-3)+5+(-7)+...+97+(-99)。第1个数是正的，第2个数是负的，第3个数是正的，第4个数是负的，以此类推。也就是说，我们只需要控制第偶数个数符号为负，然后进行累加就可以了。\n\n**实现代码如下：**\n\ntotal = 0\n\nfor i in range(1, 51):\n\nn = 2 \\* i - 1\n\n\\# 控制第偶数个数是负数\n\nif i % 2 == 0:\n\nn = -n\n\ntotal += n\n\nprint(total)",
+          "id": "ch05-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 计算0\\~1000之间，个位数字是6的所有整数之和。\n\n答案：\n\ntotal = 0\n\nfor i in range(0, 1001):\n\nif i % 10 == 6:\n\ntotal += i\n\nprint(total)",
+          "answer": "**\n\ntotal = 0\n\nfor i in range(0, 1001):\n\nif i % 10 == 6:\n\ntotal += i\n\nprint(total)",
+          "id": "ch05-co-04"
+        },
+        {
+          "number": 5,
+          "type": "coding",
+          "stem": ". 下面有一个3 × 3矩阵，编写一个程序来求它的主对角线元素之和。\n\n$$\\begin{matrix}\n1 & 5 & 3 \\\\\n2 & 4 & 1 \\\\\n4 & 6 & 2\n\\end{matrix}$$\n\n答案：\n\nnums = \\[\\[1, 5, 3\\], \\[2, 4, 1\\], \\[4, 6, 2\\]\\]\n\ntotal = 0\n\nfor i in range(3):\n\ntotal += nums\\[i\\]\\[i\\]\n\nprint(total)",
+          "answer": "nums = \\[\\[1, 5, 3\\], \\[2, 4, 1\\], \\[4, 6, 2\\]\\]\n\ntotal = 0\n\nfor i in range(3):\n\ntotal += nums\\[i\\]\\[i\\]\n\nprint(total)",
+          "id": "ch05-co-05"
+        },
+        {
+          "number": 6,
+          "type": "coding",
+          "stem": ". 编写一个Python程序，输出下面这个图案。\n\n![](media/image2.png){width=\"1.3in\" height=\"1.2333333333333334in\"}\n\n答案：\n\n\\# 控制行数\n\nfor i in range(1, 6):\n\n\\# 控制每一行前面的空格\n\nfor j in range(1, 6 - i):\n\nprint(\\' \\', end=\\'\\')\n\n\\# 控制每一行的星号输出\n\nfor j in range(1, 2 \\* i):\n\nprint(\\'\\* \\', end=\\'\\')\n\n\\# 换行\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "answer": "**\n\n\\# 控制行数\n\nfor i in range(1, 6):\n\n\\# 控制每一行前面的空格\n\nfor j in range(1, 6 - i):\n\nprint(\\' \\', end=\\'\\')\n\n\\# 控制每一行的星号输出\n\nfor j in range(1, 2 \\* i):\n\nprint(\\'\\* \\', end=\\'\\')\n\n\\# 换行\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "id": "ch05-co-06"
+        },
+        {
+          "number": 7,
+          "type": "coding",
+          "stem": "输出九九乘法表，格式如下。\n\n1 \\* 1 = 1\n\n1 \\* 2 = 2 2 \\* 2 = 4\n\n1 \\* 3 = 3 2 \\* 3 = 6 3 \\* 3 = 9\n\n......\n\n答案：\n\n使用2层for循环，一层控制行数，另一层控制列数。像这种\"二维\"的输出，不管是图案还是其他，都是使用2层for循环来实现，小伙伴们可以记住这个规律。\n\n实现代码如下：\n\nfor i in range(1, 10):\n\nfor j in range(1, i + 1):\n\nresult = str(i) + \\' \\* \\' + str(j) + \\' = \\' + str(i \\* j) + \\'\\\\t\\'\n\nprint(result, end=\\'\\')\n\n\\# 如果i和j相等，就换行\n\nif i == j:\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "answer": "**\n\n使用2层for循环，一层控制行数，另一层控制列数。像这种\"二维\"的输出，不管是图案还是其他，都是使用2层for循环来实现，小伙伴们可以记住这个规律。\n\n**实现代码如下：**\n\nfor i in range(1, 10):\n\nfor j in range(1, i + 1):\n\nresult = str(i) + \\' \\* \\' + str(j) + \\' = \\' + str(i \\* j) + \\'\\\\t\\'\n\nprint(result, end=\\'\\')\n\n\\# 如果i和j相等，就换行\n\nif i == j:\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "id": "ch05-co-07"
+        },
+        {
+          "number": 8,
+          "type": "coding",
+          "stem": "从键盘依次输入语文、数学、英语三科的成绩（都是整数），然后计算它们的平均分，接着判断平均分范围。如果平均分≥90，就输出\"A\"；如果平均分＜90并且≥80，就输出\"B\"；如果平均分＜80并且≥70，就输出\"C\"。如果平均分＜70，就输出\"D\"。\n\n答案：\n\na = int(input(\\'请输入语文成绩：\\'))\n\nb = int(input(\\'请输入数学成绩：\\'))\n\nc = int(input(\\'请输入英语成绩：\\'))\n\naverage = (a + b + c) / 3;\n\nif average \\>= 90:\n\nprint(\\'A\\')\n\nelif average \\< 90 and average \\>= 80:\n\nprint(\\'B\\')\n\nelif average \\< 80 and average \\>= 70:\n\nprint(\\'C\\')\n\nelse:\n\nprint(\\'D\\')",
+          "answer": "**\n\na = int(input(\\'请输入语文成绩：\\'))\n\nb = int(input(\\'请输入数学成绩：\\'))\n\nc = int(input(\\'请输入英语成绩：\\'))\n\naverage = (a + b + c) / 3;\n\nif average \\>= 90:\n\nprint(\\'A\\')\n\nelif average \\< 90 and average \\>= 80:\n\nprint(\\'B\\')\n\nelif average \\< 80 and average \\>= 70:\n\nprint(\\'C\\')\n\nelse:\n\nprint(\\'D\\')",
+          "id": "ch05-co-08"
+        },
+        {
+          "number": 9,
+          "type": "coding",
+          "stem": "编写程序，开发一个小型计算器，从键盘输入两个数字和一个运算符，根据运算符（+、-、\\*、/）进行相应的数学运算。如果不是这4种运算符，则输出一个提示\"符号输入有误\"。\n\n答案：\n\na = float(input(\\'请输入第1个数字：\\'))\n\nb = float(input(\\'请输入第2个数字：\\'))\n\nsymbol = input(\\'请输入一个运算符：\\')\n\nif symbol == \\'+\\':\n\nprint(a + b)\n\nelif symbol == \\'-\\':\n\nprint(a - b)\n\nelif symbol == \\'\\*\\':\n\nprint(a \\* b)\n\nelif symbol == \\'/\\':\n\nprint(a / b)\n\nelse:\n\nprint(\\'符号输入有误\\')",
+          "answer": "**\n\na = float(input(\\'请输入第1个数字：\\'))\n\nb = float(input(\\'请输入第2个数字：\\'))\n\nsymbol = input(\\'请输入一个运算符：\\')\n\nif symbol == \\'+\\':\n\nprint(a + b)\n\nelif symbol == \\'-\\':\n\nprint(a - b)\n\nelif symbol == \\'\\*\\':\n\nprint(a \\* b)\n\nelif symbol == \\'/\\':\n\nprint(a / b)\n\nelse:\n\nprint(\\'符号输入有误\\')",
+          "id": "ch05-co-09"
+        },
+        {
+          "number": 10,
+          "type": "coding",
+          "stem": ". 请输入两个整数，然后分别求它们的最大公约数和最小公倍数，最后输出结果。\n\n答案：\n\n想要求两个整数的最大公约数，我们可以先拿到这两个整数中的最小值，然后使用一个for循环从这个最小值开始往回自减，每一次递减都对这两个整数进行求余。当求余结果同时为0，说明当前循环的值就是它们的最大公约数。注意这里的for循环应该使用递减，而不是递增。\n\n有了最大公约数，最小公倍数就很好求了。我们可以套用下面这样的一个公式：\n\n最小公倍数 = 两数之积 / 最大公约数\n\n实现代码如下：\n\na = int(input(\\'请输入第1个整数：\\'))\n\nb = int(input(\\'请输入第2个整数：\\'))\n\n\\# 求最大公约数\n\nif a \\< b:\n\nmin = a\n\nelse:\n\nmin = b\n\nfor i in range(min, 1, -1):\n\nif (a % i == 0) and (b % i == 0):\n\nresult1 = i\n\nbreak\n\n\\# 求最小公倍数\n\nresult2 = int(a \\* b / result1)\n\nprint(\\'最大公约数：\\', result1)\n\nprint(\\'最小公倍数：\\', result2)",
+          "answer": "**\n\n想要求两个整数的最大公约数，我们可以先拿到这两个整数中的最小值，然后使用一个for循环从这个最小值开始往回自减，每一次递减都对这两个整数进行求余。当求余结果同时为0，说明当前循环的值就是它们的最大公约数。注意这里的for循环应该使用递减，而不是递增。\n\n有了最大公约数，最小公倍数就很好求了。我们可以套用下面这样的一个公式：\n\n最小公倍数 = 两数之积 / 最大公约数\n\n**实现代码如下：**\n\na = int(input(\\'请输入第1个整数：\\'))\n\nb = int(input(\\'请输入第2个整数：\\'))\n\n\\# 求最大公约数\n\nif a \\< b:\n\nmin = a\n\nelse:\n\nmin = b\n\nfor i in range(min, 1, -1):\n\nif (a % i == 0) and (b % i == 0):\n\nresult1 = i\n\nbreak\n\n\\# 求最小公倍数\n\nresult2 = int(a \\* b / result1)\n\nprint(\\'最大公约数：\\', result1)\n\nprint(\\'最小公倍数：\\', result2)",
+          "id": "ch05-co-10"
+        },
+        {
+          "number": 11,
+          "type": "coding",
+          "stem": ". 编写一个程序，输入一个数字n，然后计算n+nn+nnn+nn..n的和total。比如，当输入1时，total=1；当输入2时，total=2+22；当输入3时，total=3+33+333，......，以此类推。\n\n答案：\n\n当输入1时，total = 1。\n\n当输入2时，total = 2 + 22 = 2 \\* (1 + 11) = 2 \\* 12 = 2 \\* 1 \\* 10 ^1^+ 2 \\* 2 \\* 10^0^。\n\n当输入3时，total = 3 + 33 + 333 = 3 \\* (1 + 11 + 111) = 3 \\* 123 = 3 \\* 1 \\* 10^2^ + 3 \\* 2 \\* 10^1^ + 3 \\* 3 \\* 10^0^。\n\n......\n\n当输入n时，total = n \\* 1 \\* 10^n-1^ + n \\* 2 \\* 10^n-2^ + \\... + n\\*n\\*10^n-n^。\n\n实现代码如下：\n\nn = int(input(\\'请输入一个数字：\\'))\n\nresult = 0\n\nfor i in range(1, n + 1):\n\nresult += n \\* i \\* (10 \\*\\* (n - i))\n\nprint(result)",
+          "answer": "当输入1时，total = 1。\n\n当输入2时，total = 2 + 22 = 2 \\* (1 + 11) = 2 \\* 12 = 2 \\* 1 \\* 10 ^1^+ 2 \\* 2 \\* 10^0^。\n\n当输入3时，total = 3 + 33 + 333 = 3 \\* (1 + 11 + 111) = 3 \\* 123 = 3 \\* 1 \\* 10^2^ + 3 \\* 2 \\* 10^1^ + 3 \\* 3 \\* 10^0^。\n\n......\n\n当输入n时，total = n \\* 1 \\* 10^n-1^ + n \\* 2 \\* 10^n-2^ + \\... + n\\*n\\*10^n-n^。\n\n实现代码如下：\n\nn = int(input(\\'请输入一个数字：\\'))\n\nresult = 0\n\nfor i in range(1, n + 1):\n\nresult += n \\* i \\* (10 \\*\\* (n - i))\n\nprint(result)",
+          "id": "ch05-co-11"
+        },
+        {
+          "number": 12,
+          "type": "coding",
+          "stem": ". 编写一个程序，来求解猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个。第二天早上又将剩下的桃子吃掉一半，又多吃了一个。以后每天早上都吃了前一天剩下的一半零一个。到第10天早上想再吃时，见只剩下一个桃子了。请求出猴子第一天共摘了多少个桃子？\n\n答案：\n\ntotal = 1\n\nfor i in range(9):\n\ntotal = (total + 1) \\* 2\n\nprint(total)",
+          "answer": "total = 1\n\nfor i in range(9):\n\ntotal = (total + 1) \\* 2\n\nprint(total)",
+          "id": "ch05-co-12"
+        },
+        {
+          "number": 13,
+          "type": "coding",
+          "stem": ". 编写一个程序，来求解百钱买百鸡问题：假设公鸡5元一只，母鸡3元一只，小鸡1元三只，现有100元钱想买100只鸡，有多少种买法？\n\n答案：\n\n从题目可以知道，大鸡最多买20只，中鸡最多买33只。\n\nfor x in range(21):\n\nfor y in range(34):\n\nz = 100 - x - y\n\nif x \\* 5 + y \\* 3 + z / 3 == 100:\n\nresult = \\'大鸡：\\' + str(x) + \\'，中鸡：\\' + str(y) + \\'，小鸡：\\' + str(z)\n\nprint(result)\n\n可能你会想到使用下面这种算法，不过这种算法效率比上面的会低很多，而且存在重复的结果，并不推荐使用。\n\n\\# 不推荐\n\nfor x in range(101):\n\nfor y in range(101):\n\nfor y in range(101):\n\nz = 100 - x - y\n\nif x \\* 5 + y \\* 3 + z / 3 == 100:\n\nresult = \\'大鸡：\\' + str(x) + \\'，中鸡：\\' + str(y) + \\'，小鸡：\\' + str(z)\n\nprint(result)",
+          "answer": "从题目可以知道，大鸡最多买20只，中鸡最多买33只。\n\nfor x in range(21):\n\nfor y in range(34):\n\nz = 100 - x - y\n\nif x \\* 5 + y \\* 3 + z / 3 == 100:\n\nresult = \\'大鸡：\\' + str(x) + \\'，中鸡：\\' + str(y) + \\'，小鸡：\\' + str(z)\n\nprint(result)\n\n可能你会想到使用下面这种算法，不过这种算法效率比上面的会低很多，而且存在重复的结果，并不推荐使用。\n\n\\# 不推荐\n\nfor x in range(101):\n\nfor y in range(101):\n\nfor y in range(101):\n\nz = 100 - x - y\n\nif x \\* 5 + y \\* 3 + z / 3 == 100:\n\nresult = \\'大鸡：\\' + str(x) + \\'，中鸡：\\' + str(y) + \\'，小鸡：\\' + str(z)\n\nprint(result)",
+          "id": "ch05-co-13"
+        }
+      ]
+    }
+  ]
+}

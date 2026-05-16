@@ -1,0 +1,1254 @@
+{
+  "id": "ch02",
+  "title": "列表与元组",
+  "order": 2,
+  "total_questions": 80,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": "在Python中，序列这个类型不包括（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "字符串"
+            },
+            {
+              "label": "B",
+              "text": "字典"
+            },
+            {
+              "label": "C",
+              "text": "列表"
+            },
+            {
+              "label": "D",
+              "text": "元组"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-01",
+          "answer": [
+            "B"
+          ],
+          "explanation": "序列只有3种：列表、元组、字符串。"
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": "在下面选项中，哪一个不是合法的元组？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "(123, )"
+            },
+            {
+              "label": "B",
+              "text": "(\\'Python\\')"
+            },
+            {
+              "label": "C",
+              "text": "()"
+            },
+            {
+              "label": "D",
+              "text": "(123, \\'Python\\')"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-02",
+          "answer": [
+            "B"
+          ],
+          "explanation": "B中，对于只有一个元素的元组，必须在元素后面加上英文逗号，所以正确的写法应该是：(\\'Python\\', )。(\\'Python\\')本质上是一个字符串，你可以执行下面代码试一下：\n\nval = (\\'Python\\')\n\nprint(type(val)) \\# 输出：\\<class \\'str\\'\\>"
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 在Python中，可以在列表任意位置添加新元素的方法是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "append()"
+            },
+            {
+              "label": "B",
+              "text": "insert()"
+            },
+            {
+              "label": "C",
+              "text": "add()"
+            },
+            {
+              "label": "D",
+              "text": "get()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-03",
+          "answer": [
+            "B"
+          ],
+          "explanation": "append()方法只能在列表末尾添加新元素，另外列表是不存在add()和get()这两个方法的。"
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": "如果想要对列表中元素进行降序排列（即从大到小），sort()方法的参数reverse的取值应该是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "True"
+            },
+            {
+              "label": "B",
+              "text": "true"
+            },
+            {
+              "label": "C",
+              "text": "False"
+            },
+            {
+              "label": "D",
+              "text": "false"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-04",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": "下面有关列表的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "构成列表的所有元素的数据类型必须是相同的"
+            },
+            {
+              "label": "B",
+              "text": "列表元素的下标依次是1、2、3..."
+            },
+            {
+              "label": "C",
+              "text": "列表支持in运算符"
+            },
+            {
+              "label": "D",
+              "text": "可以使用append()方法在列表开始处添加新元素"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-05",
+          "answer": [
+            "C"
+          ],
+          "explanation": "A中，列表元素可以是不同的数据类型。\n\nB中，列表元素下标是从0开始的。\n\nD中，append()方法只能在列表结尾处添加新元素。"
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": "下面有关列表和元组的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "列表可以添加新的元素，元组不可以"
+            },
+            {
+              "label": "B",
+              "text": "可以使用大括号\"{}\"来定义一个空元组"
+            },
+            {
+              "label": "C",
+              "text": "列表的类型为\"tuple\"，元组的类型为\"list\""
+            },
+            {
+              "label": "D",
+              "text": "所有能用于列表的方法，同样也能用于元组"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-06",
+          "answer": [
+            "A"
+          ],
+          "explanation": "B中，空元组应该使用小括号\"()\"来定义。\n\nC中，列表的类型为\"list\"，元组的类型为\"tuple\"。\n\nD中，会修改元素的方法，不能用于元组。"
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": "如果列表list所有元素都是数字，那么下面说法正确的是（ ）。（选2项）",
+          "choices": [
+            {
+              "label": "A",
+              "text": "list\\[m:n\\]返回的结果是一个列表"
+            },
+            {
+              "label": "B",
+              "text": "list\\[m:n\\]返回的结果是一个数字"
+            },
+            {
+              "label": "C",
+              "text": "list\\[m:\\]返回的结果是一个数字"
+            },
+            {
+              "label": "D",
+              "text": "list\\[m\\]返回的结果是一个数字"
+            }
+          ],
+          "is_multi_select": true,
+          "id": "ch02-si-07",
+          "answer": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": "下面这个列表中数值最小的和数值最大的两个元素下标分别是（ ）。\n\nnums = \\[3, 9, 1, 12, 36, 50\\]",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2, 5"
+            },
+            {
+              "label": "B",
+              "text": "3, 6"
+            },
+            {
+              "label": "C",
+              "text": "2, 6"
+            },
+            {
+              "label": "D",
+              "text": "3, 5"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-08",
+          "answer": [
+            "A"
+          ],
+          "explanation": "最小值为1，是第3个元素，其下标为2。最大值为50，是第6个元素，其下标为5。"
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": "已知x = \\[\\'Python\\', \\'Java\\', \\'Go\\'\\]，那么x\\[-1\\]的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'Python\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'Java\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'Go\\'"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-09",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": "已知\\[1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\]，那么x\\[-3:\\]的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\[8, 9\\]"
+            },
+            {
+              "label": "B",
+              "text": "\\[9, 10\\]"
+            },
+            {
+              "label": "C",
+              "text": "\\[8, 9, 10\\]"
+            },
+            {
+              "label": "D",
+              "text": "\\[7, 8, 9\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-10",
+          "answer": [
+            "C"
+          ],
+          "explanation": "x\\[-3:\\]获取的范围是：倒数第3个元素到结尾。"
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": ". 已知x = list(range(6))，其中不能在列表x的尾部添加一个元素8的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "x.insert(6, 8)"
+            },
+            {
+              "label": "D",
+              "text": "x.append(8)"
+            },
+            {
+              "label": "C",
+              "text": "x\\[6:\\] = 8"
+            },
+            {
+              "label": "D",
+              "text": "x.extend(\\[8\\])"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-11",
+          "answer": [
+            "C"
+          ],
+          "explanation": "C中，如果使用切片的语法来添加元素，正确的语法应该是：x\\[6:\\]=\\[8\\]。由于列表的切片本身也是一个列表，因此使用切片来修改列表，应该赋一个列表而不能赋一个数值。"
+        },
+        {
+          "number": 12,
+          "type": "single_choice",
+          "stem": ". 已知字符串s = \\'python\\'，则print(s\\[1\\] + s\\[3\\])的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'yt\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'yth\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'pt\\'"
+            },
+            {
+              "label": "D",
+              "text": "\\'yh\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-12",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 13,
+          "type": "single_choice",
+          "stem": ". 已知x=\\[(2, 3), (2), (2,)\\]，那么表达式x.count(2)的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "2"
+            },
+            {
+              "label": "C",
+              "text": "1"
+            },
+            {
+              "label": "D",
+              "text": "0"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-13",
+          "answer": [
+            "C"
+          ],
+          "explanation": "需要注意的是，(2)是一个数值2，而(2,)是一个元组（该元组只有一个元素2）。然后x.count(2)是针对的是x的元素，而不包括元素的元素。"
+        },
+        {
+          "number": 14,
+          "type": "single_choice",
+          "stem": ". 已知x = \\[8, 22, 34, 9, 7\\]，那么表达式len(x) + min(x)的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "5"
+            },
+            {
+              "label": "B",
+              "text": "34"
+            },
+            {
+              "label": "C",
+              "text": "7"
+            },
+            {
+              "label": "D",
+              "text": "12"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-14",
+          "answer": [
+            "D"
+          ],
+          "explanation": "len(x)的值为5，min(x)的值为7，然后5+7=12。"
+        },
+        {
+          "number": 15,
+          "type": "single_choice",
+          "stem": ". 已知x = \\[1, 2, 3\\]，以下操作执行会报错的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "x.remove(3)"
+            },
+            {
+              "label": "B",
+              "text": "x\\[3\\] = 10"
+            },
+            {
+              "label": "C",
+              "text": "x.pop()"
+            },
+            {
+              "label": "D",
+              "text": "del x\\[-1\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-15",
+          "answer": [
+            "B"
+          ],
+          "explanation": "B中，3已经超出列表最大索引，因为x的最大索引为2（从0开始）。"
+        },
+        {
+          "number": 16,
+          "type": "single_choice",
+          "stem": ". 假设guests = \\[\\'Jobs\\', \\'Cook\\', \\'Musk\\', \\'Bill\\', \\'Page\\'\\]，下列删除\\'Musk\\'的方法，哪种是错误的？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "del guests\\[2\\]"
+            },
+            {
+              "label": "B",
+              "text": "guests.pop(2)"
+            },
+            {
+              "label": "C",
+              "text": "guests.remove(2)"
+            },
+            {
+              "label": "D",
+              "text": "guests.remove(\\'Musk\\')"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-16",
+          "answer": [
+            "C"
+          ],
+          "explanation": "remove()方法是根据\"值\"来删除元素的，而不是根据\"下标\"来删除元素的。"
+        },
+        {
+          "number": 17,
+          "type": "single_choice",
+          "stem": ". 有一个列表letters = \\[\\'a\\', \\'b\\', \\'c\\'\\]，如果想要在\\'a\\'和\\'b\\'这两个元素中间插入一个元素\\'m\\'，可以使用（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "letters.add(0, \\'m\\')"
+            },
+            {
+              "label": "B",
+              "text": "letters.add(1, \\'m\\')"
+            },
+            {
+              "label": "C",
+              "text": "letters.insert(0, \\'m\\')"
+            },
+            {
+              "label": "D",
+              "text": "letters.insert(1, \\'m\\')"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-17",
+          "answer": [
+            "D"
+          ],
+          "explanation": "列表并没有add()这个方法，排除A和B。在C中，letters.insert(0, \\'m\\')是在列表第一个元素之前插入，而不是在\\'a\\'和\\'b\\'这两个元素中间插入。"
+        },
+        {
+          "number": 18,
+          "type": "single_choice",
+          "stem": ". 已知x = \\[1, 2, 3, 3, 4\\]，那么执行语句x.remove(3)之后，表达式x.index(4)的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "4"
+            },
+            {
+              "label": "C",
+              "text": "5"
+            },
+            {
+              "label": "D",
+              "text": "2"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-18",
+          "answer": [
+            "A"
+          ],
+          "explanation": "remove()方法只会删除符合条件的第一个元素，执行了x.remove(3)之后，x的值为\\[1, 2, 3, 4\\]，因此x.index(4)的值为3。"
+        },
+        {
+          "number": 19,
+          "type": "single_choice",
+          "stem": ". 使用列表推导式生成1\\~10之间所有奇数，不能满足要求的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\[2 \\* i - 1 for i in range(1, 6)\\]"
+            },
+            {
+              "label": "B",
+              "text": "\\[i for i in range(1, 10, 2)\\]"
+            },
+            {
+              "label": "C",
+              "text": "\\[i for i in range(0, 10, 2)\\]"
+            },
+            {
+              "label": "D",
+              "text": "\\[i for i in range(1, 10) if i % 2 != 0\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-19",
+          "answer": [
+            "C"
+          ],
+          "explanation": "C中，表达式返回的值为\\[0, 2, 4, 6, 8\\]。"
+        },
+        {
+          "number": 20,
+          "type": "single_choice",
+          "stem": "下面这段Python代码最终得到的数组colors中的第1个元素是（ ）。\n\ncolors = \\[\\'red\\', \\'green\\', \\'blue\\'\\]\n\ncolors\\[1\\] = \\'yellow\\'",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'red\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'green\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'yellow\\'"
+            },
+            {
+              "label": "D",
+              "text": "\\'blue\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-20",
+          "answer": [
+            "A"
+          ],
+          "explanation": "colors\\[1\\] = \\'yellow\\'修改的是第2个元素，而不是第1个元素，colors最终的值为\\[\\'red\\', \\'yellow\\', \\'blue\\'\\]。"
+        },
+        {
+          "number": 21,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的运行结果是（ ）。\n\nnums = \\[1, 2, 3, 4, 5\\]\n\nresult = 0\n\nfor i in range(1, len(nums)):\n\nresult += nums\\[i\\]\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "15"
+            },
+            {
+              "label": "B",
+              "text": "14"
+            },
+            {
+              "label": "C",
+              "text": "12345"
+            },
+            {
+              "label": "D",
+              "text": "2345"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-21",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 22,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nanimals = \\[\\'ant\\', \\'bee\\', \\'cat\\', \\'dog\\', \\'ewe\\'\\]\n\nprint(animals\\[0\\] == animals\\[0:1\\])",
+          "choices": [
+            {
+              "label": "A",
+              "text": "True"
+            },
+            {
+              "label": "B",
+              "text": "False"
+            },
+            {
+              "label": "C",
+              "text": "None"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-22",
+          "answer": [
+            "B"
+          ],
+          "explanation": "animals\\[0\\]是一个字符串，而animals\\[0:1\\]是一个列表，两者比较的结果就是False。"
+        },
+        {
+          "number": 23,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\nx = \\[1, 2\\]\n\ny = x\\[:\\]\n\ny.append(3)\n\nprint(x)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\[1, 2\\]"
+            },
+            {
+              "label": "B",
+              "text": "\\[1, 2, 3\\]"
+            },
+            {
+              "label": "C",
+              "text": "\\[3\\]"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-23",
+          "answer": [
+            "A"
+          ],
+          "explanation": "y = x\\[:\\]实现的是深拷贝，所以修改y的值，并不会影响x的值。"
+        },
+        {
+          "number": 24,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\na = \\[1, 2, 3, \\'\\', None, (), \\[\\]\\]\n\nprint(len(a))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "4"
+            },
+            {
+              "label": "B",
+              "text": "5"
+            },
+            {
+              "label": "C",
+              "text": "6"
+            },
+            {
+              "label": "D",
+              "text": "7"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-24",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 25,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果为（ ）。\n\nx = \\[\\'happy\\', \\'new\\', \\'year\\'\\]\n\ndel x\\[0\\]\n\nresult = x\\[0\\]\\[:2\\]\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\'ha\\'"
+            },
+            {
+              "label": "B",
+              "text": "\\'ne\\'"
+            },
+            {
+              "label": "C",
+              "text": "\\'py\\'"
+            },
+            {
+              "label": "D",
+              "text": "\\'ew\\'"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-25",
+          "answer": [
+            "B"
+          ],
+          "explanation": "执行了del x\\[0\\]之后，x的值为\\[\\'new\\', \\'year\\'\\]。x\\[0\\]\\[:2\\]表示对x\\[0\\]执行切片操作，由于此时x\\[0\\]的值为\\'new\\'，而\\[:2\\]获取的范围为从开始到第3个元素（不包括第3个元素），所以结果就是\\'ne\\'。"
+        },
+        {
+          "number": 26,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码执行之后，a和b的值分别是（ ）。\n\nnums = \\[4, 5, 3, 6, 7, 8, 2, 9, 1\\]\n\na = 1\n\nb = 1\n\nfor i in range(1, len(nums)):\n\nif nums\\[i\\] \\>= nums\\[i-1\\]:\n\nb += 1\n\na = max(a, b)\n\nelse:\n\nb = 1\n\nprint(a, b)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "4和1"
+            },
+            {
+              "label": "B",
+              "text": "1和4"
+            },
+            {
+              "label": "C",
+              "text": "5和1"
+            },
+            {
+              "label": "D",
+              "text": "9和1"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch02-si-26",
+          "answer": [
+            "A"
+          ],
+          "explanation": "这段代码实现的功能其实很简单：遍历nums每个元素，对于相邻的两个元素，如果右边元素大于等于左边元素，就使得b加上1，然后a取a和b的最大值；如果右边元素小于左边元素，就重置b的值为1。最后只需要一个个元素推算就可以得到结果了。"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 列表中所有元素都必须是同一种数据类型。",
+          "id": "ch02-tr-01",
+          "answer": "false"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 创建只包含一个元素的元组时，必须在元素后面加一个逗号，例如(3, )。",
+          "id": "ch02-tr-02",
+          "answer": "true"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 只能通过切片访问列表的元素，不能通过切片来修改列表的元素。",
+          "id": "ch02-tr-03",
+          "answer": "false"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 只能通过切片访问元组的元素，不能通过切片来修改元组的元素。",
+          "id": "ch02-tr-04",
+          "answer": "true"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". del关键字既可以删除列表的一个元素，也可以删除整个列表。",
+          "id": "ch02-tr-05",
+          "answer": "true",
+          "explanation": "del关键字可以删除列表的一个元素，比如del list\\[n\\]。它也可以删除整个列表，比如del list。需要注意的是，删除列表并不是清空列表，删除列表之后，再访问该列表就会报错。而清空列表之后，访问该列表的值则是一个空列表\"\\[\\]\"。"
+        },
+        {
+          "number": 6,
+          "type": "true_false",
+          "stem": ". 对于大量列表的连接，extend()方法比\"+\"运算符具有更高的效率。",
+          "id": "ch02-tr-06",
+          "answer": "true"
+        },
+        {
+          "number": 7,
+          "type": "true_false",
+          "stem": ". 列表的访问速度比元组要快一些，如果定义了一系列常量值，并且主要用途仅仅是对其进行遍历而不需要进行任何修改，建议使用列表而不使用元组。",
+          "id": "ch02-tr-07",
+          "answer": "false",
+          "explanation": "把\"元组\"和\"列表\"的位置调换就对了。"
+        },
+        {
+          "number": 8,
+          "type": "true_false",
+          "stem": ". 表达式(i \\* 2 for i in range(100))的结果是一个元组。",
+          "id": "ch02-tr-08",
+          "answer": "false",
+          "explanation": "元组不存在推导式的语法，但是(i \\* 2 for i in range(100))这种表达式是可行的，它属于元组生成器，在第12章会介绍到。"
+        },
+        {
+          "number": 9,
+          "type": "true_false",
+          "stem": ". 已知x为非空列表，那么执行语句x\\[0\\]=3之后，列表对象x的内存地址不变。",
+          "id": "ch02-tr-09",
+          "answer": "true"
+        },
+        {
+          "number": 10,
+          "type": "true_false",
+          "stem": ". 假设有非空列表x，那么x.append(3)、x=x+\\[3］与x.insert(0, 3)在执行时间上基本没有太大区别。",
+          "id": "ch02-tr-10",
+          "answer": "false"
+        },
+        {
+          "number": 11,
+          "type": "true_false",
+          "stem": ". 已知x是个列表对象，那么执行语句 y=x\\[:\\]之后，对 y 所做的任何操作都会同样作用到x上。",
+          "id": "ch02-tr-11",
+          "answer": "false",
+          "explanation": "y=x\\[:\\]实现的是深拷贝。"
+        },
+        {
+          "number": 12,
+          "type": "true_false",
+          "stem": ". 已知x是一个列表，那么x = x\\[3:\\] + x\\[:3\\]可以实现把列表x中的所有元素循环左移3位。",
+          "id": "ch02-tr-12",
+          "answer": "true",
+          "explanation": "举个简单例子，假如x = \\[1, 2, 3, 4, 5\\]，此时x\\[3:\\]的值为\\[4, 5\\]，而x\\[:3\\]的值为\\[1, 2, 3\\]。因此x\\[3:\\] + x\\[:3\\]等于\\[4, 5\\] + \\[1, 2, 3\\]，也就是\\[4, 5, 1, 2, 3\\]。此时就相当于把x中所有元素循环左移3位。"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[1, 2, 3\\] \\* 2的执行结果是 。",
+          "id": "ch02-fi-01",
+          "answer": [
+            "1, 2, 3\\] \\* 2的执行结果是 [\\[1, 2, 3, 1, 2, 3\\]"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "fill_blank",
+          "stem": ". 假设a = (10)，那么a的类型是 ；假设b = (10, )，那么b的类型是 。",
+          "id": "ch02-fi-02",
+          "answer": [
+            "数字",
+            "元组"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "fill_blank",
+          "stem": ". 表达式(1) + (2)的值为 ，表达式(1, ) + (2, )的值为 。",
+          "id": "ch02-fi-03",
+          "answer": [
+            "3",
+            "(1, 2)"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[1, 2\\] + \\[3\\]的值为 。",
+          "id": "ch02-fi-04",
+          "answer": [
+            "1, 2\\] + \\[3\\]的值为 [\\[1, 2, 3\\]"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "fill_blank",
+          "stem": ". 已知x = (5)，那么表达式x \\* 3的值为 。",
+          "id": "ch02-fi-05",
+          "answer": [
+            "15"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "fill_blank",
+          "stem": ". 已知x = (6,)，那么表达式 x \\* 3 的值为 。",
+          "id": "ch02-fi-06",
+          "answer": [
+            "(6, 6, 6)"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "fill_blank",
+          "stem": ". 表达式str(\\[1, 2, 3\\])的值为 。",
+          "id": "ch02-fi-07",
+          "answer": [
+            "1, 2, 3\\])的值为 [\\'\\[1, 2, 3\\]\\'"
+          ],
+          "explanation": "特别注意，str()函数是将整个列表转换为一个字符串，而不是将列表元素转换为字符串。"
+        },
+        {
+          "number": 8,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[1, 2, 3\\].count(4)的值为 。",
+          "id": "ch02-fi-08",
+          "answer": [
+            "1, 2, 3\\].count(4)的值为 [0"
+          ]
+        },
+        {
+          "number": 9,
+          "type": "fill_blank",
+          "stem": ". 表达式 len(range(1,10))的值为 。",
+          "id": "ch02-fi-09",
+          "answer": [
+            "9"
+          ],
+          "explanation": "range(1, 10)的取值范围为\\[1, 10)，包含1不包含10，只有9个数字，所以长度为9。"
+        },
+        {
+          "number": 10,
+          "type": "fill_blank",
+          "stem": ". 使用list()函数可以将一个可迭代对象转化为一个列表，那么表达式list(range(1, 10, 3))\\[1:\\]的执行结果是 。",
+          "id": "ch02-fi-10",
+          "answer": [
+            "1:\\]的执行结果是 [\\[4, 7\\]"
+          ],
+          "explanation": "range(1, 10, 3)的值为\\[1, 4, 7\\]。"
+        },
+        {
+          "number": 11,
+          "type": "fill_blank",
+          "stem": ". 表达式3 in \\[1, 2, 3, 4\\]的值为 ，表达式\\[3\\] in \\[1, 2, 3, 4\\]的值为 。",
+          "id": "ch02-fi-11",
+          "answer": [
+            "1, 2, 3, 4\\]的值为 [True",
+            "3\\] in \\[1, 2, 3, 4\\]的值为 [False"
+          ]
+        },
+        {
+          "number": 12,
+          "type": "fill_blank",
+          "stem": ". 已知列表x中包含超过5个以上的元素，那么表达式x == x\\[:5\\] + x\\[5:\\]的值为 。",
+          "id": "ch02-fi-12",
+          "answer": [
+            ":5\\] + x\\[5:\\]的值为 [True"
+          ]
+        },
+        {
+          "number": 13,
+          "type": "fill_blank",
+          "stem": ". 使用切片操作在列表对象x的开始处增加一个元素3的代码为 。",
+          "id": "ch02-fi-13",
+          "answer": [
+            "x\\[0:0\\] = \\[3\\]"
+          ],
+          "explanation": "这里如果写成x\\[0:1\\]=\\[3\\]就是错的，你可以运行下面代码测试一下。\n\nx = \\[7, 8, 9\\]\n\nx\\[0:1\\] = \\[3\\]\n\nprint(x) \\# 输出：\\[3, 8, 9\\]"
+        },
+        {
+          "number": 14,
+          "type": "fill_blank",
+          "stem": ". 表达式\\'\\'.join(list(\\'hello world\\'))的值为 。",
+          "id": "ch02-fi-14",
+          "answer": [
+            "\\'hello world\\'"
+          ]
+        },
+        {
+          "number": 15,
+          "type": "fill_blank",
+          "stem": ". 已知x=list(range(10))，则表达式x\\[-4:\\]的值为 。",
+          "id": "ch02-fi-15",
+          "answer": [
+            "-4:\\]的值为 [\\[6, 7, 8, 9\\]"
+          ],
+          "explanation": "x\\[-4\\]表示截取范围为：倒数第4个元素到结尾。"
+        },
+        {
+          "number": 16,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[3\\]，那么执行x += \\[5\\]之后，x的值为 。",
+          "id": "ch02-fi-16",
+          "answer": [
+            "3\\]，那么执行x += \\[5\\]之后，x的值为 [\\[3, 5\\]"
+          ]
+        },
+        {
+          "number": 17,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[1, 2, 3\\]，那么执行语句x.pop(0)之后，x的值为 。",
+          "id": "ch02-fi-17",
+          "answer": [
+            "1, 2, 3\\]，那么执行语句x.pop(0)之后，x的值为 [\\[2, 3\\]"
+          ],
+          "explanation": "x.pop(0)表示删除x的第1个元素。"
+        },
+        {
+          "number": 18,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[3, 5, 7\\]，那么执行语句x\\[:3\\] = \\[2\\]之后，x的值为 。",
+          "id": "ch02-fi-18",
+          "answer": [
+            "3, 5, 7\\]，那么执行语句x\\[:3\\] = \\[2\\]之后，x的值为 [\\[2\\]"
+          ],
+          "explanation": "x\\[:3\\]表示获取前3个元素，也就是\\[3, 5, 7\\]，然后把这一部分替换成另一个列表\\[2\\]。"
+        },
+        {
+          "number": 19,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[1, 2, 3, 2, 3\\]，执行语句x.remove(2) 之后，x的值为 。",
+          "id": "ch02-fi-19",
+          "answer": [
+            "1, 2, 3, 2, 3\\]，执行语句x.remove(2) 之后，x的值为 [\\[1, 3, 2, 3\\]"
+          ],
+          "explanation": "注意，remove()方法是根据\"值\"来删除元素的，而不是根据\"下标\"来删除元素的。remove(2)中的\"2\"是一个值，而不是一个下标，这里别搞错了。默认情况下，remove()方法会删除第一个符合条件的元素。"
+        },
+        {
+          "number": 20,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[3, 5, 7\\]，那么执行语句x\\[len(x):\\] = \\[1, 2\\]之后，x的值为 。",
+          "id": "ch02-fi-20",
+          "answer": [
+            "3, 5, 7\\]，那么执行语句x\\[len(x):\\] = \\[1, 2\\]之后，x的值为 [\\[3, 5, 7, 1, 2\\]"
+          ],
+          "explanation": "len(x)的值为3，也就是执行x\\[3:\\] = \\[1, 2\\]，也就是将第4个元素到末尾的范围设置为\\[1, 2\\]，最后x的值为\\[3, 5, 7, 1, 2\\]。"
+        },
+        {
+          "number": 21,
+          "type": "fill_blank",
+          "stem": ". 已知列表x = \\[1, 2, 3\\]，那么执行语句x.insert(1, 4)之后，x的值为 。",
+          "id": "ch02-fi-21",
+          "answer": [
+            "1, 2, 3\\]，那么执行语句x.insert(1, 4)之后，x的值为 [\\[1, 4, 2, 3\\]"
+          ],
+          "explanation": "x.insert(1, 4)表示在第2个元素前插入4，此时第2个元素就是4，后面的列表元素整体往后移动一位。"
+        },
+        {
+          "number": 22,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[1, 2, 3, 4, 5\\]，那么执行语句del x\\[1:3\\]之后，x的值为 。",
+          "id": "ch02-fi-22",
+          "answer": [
+            "1, 2, 3, 4, 5\\]，那么执行语句del x\\[1:3\\]之后，x的值为 [\\[1, 4, 5\\]"
+          ],
+          "explanation": "x\\[1:3\\]获取的范围为\\[1, 3)，包含1但不包含3。"
+        },
+        {
+          "number": 23,
+          "type": "fill_blank",
+          "stem": ". 已知列表x = \\[1, 2\\]，那么执行语句x.extend(\\[3\\])之后，x的值为 。",
+          "id": "ch02-fi-23",
+          "answer": [
+            "1, 2\\]，那么执行语句x.extend(\\[3\\])之后，x的值为 [\\[1, 2, 3\\]"
+          ]
+        },
+        {
+          "number": 24,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[\\[2\\], \\[3\\]\\]，那么执行x\\[0\\].append(1)之后，x的值为 。",
+          "id": "ch02-fi-24",
+          "answer": [
+            "\\[2\\], \\[3\\]\\]，那么执行x\\[0\\].append(1)之后，x的值为 [\\[\\[2, 1\\], \\[3\\]\\]"
+          ],
+          "explanation": "x\\[0\\]的值为\\[2\\]。执行x\\[0\\].append(1)之后，x\\[0\\]的值为\\[2, 1\\]， 因此x的值为\\[\\[2, 1\\], \\[3\\]\\]。"
+        },
+        {
+          "number": 25,
+          "type": "fill_blank",
+          "stem": ". 已知列表x = \\[1, 2\\]，那么连续执行y = x和y.append(3)之后，x的值为 。",
+          "id": "ch02-fi-25",
+          "answer": [
+            "1, 2\\]，那么连续执行y = x和y.append(3)之后，x的值为 [\\[1, 2, 3\\]"
+          ],
+          "explanation": "y = x其实执行的是浅拷贝。"
+        },
+        {
+          "number": 26,
+          "type": "fill_blank",
+          "stem": ". 使用列表推导式生成包含10个数字5的列表，其语句可以写成 。",
+          "id": "ch02-fi-26",
+          "answer": [
+            "\\[5 for in range(10)\\]"
+          ]
+        },
+        {
+          "number": 27,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[str(i) for i in range(3)\\]的值为 。",
+          "id": "ch02-fi-27",
+          "answer": [
+            "str(i) for i in range(3)\\]的值为 [\\[\\'0\\', \\'1\\', \\'2\\'\\]"
+          ]
+        },
+        {
+          "number": 28,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[x\\*x for x in \\[1, 2, 3, 4, 5\\] if x \\<= 3\\]的值是 。",
+          "id": "ch02-fi-28",
+          "answer": [
+            "x\\*x for x in \\[1, 2, 3, 4, 5\\] if x \\<= 3\\]的值是 [\\[1, 4, 9\\]"
+          ]
+        },
+        {
+          "number": 29,
+          "type": "fill_blank",
+          "stem": ". 表达式\\[x for x in \\[9, 2, 6, 7, 5\\] if x % 2 == 1\\]的值为 。",
+          "id": "ch02-fi-29",
+          "answer": [
+            "x for x in \\[9, 2, 6, 7, 5\\] if x % 2 == 1\\]的值为 [\\[9, 7, 5\\]"
+          ]
+        },
+        {
+          "number": 30,
+          "type": "fill_blank",
+          "stem": ". 已知x = \\[9, 5, 3, 7\\]，那么表达式\\[x.index(i) for i in x if i \\> 5\\]的值为 。",
+          "id": "ch02-fi-30",
+          "answer": [
+            "9, 5, 3, 7\\]，那么表达式\\[x.index(i) for i in x if i \\> 5\\]的值为 [\\[0, 3\\]"
+          ]
+        },
+        {
+          "number": 31,
+          "type": "fill_blank",
+          "stem": ". 已知列表x = \\[\\[1, 2, 3\\], \\[4, 5, 6\\]\\]，那么表达式\\[\\[row\\[i\\] for row in x\\] for i in range(len(x\\[0\\]))\\]的值为 。",
+          "id": "ch02-fi-31",
+          "answer": [
+            "\\[1, 2, 3\\], \\[4, 5, 6\\]\\]，那么表达式\\[\\[row\\[i\\] for row in x\\] for i in range(len(x\\[0\\]))\\]的值为 [\\[\\[1, 4\\], \\[2, 5\\], \\[3, 6\\]\\]"
+          ],
+          "explanation": "首先要清楚一点，x是一个二维列表，它的每个元素本身是一个一维列表。len(x\\[0\\])的值为3，所以表达式等价于：\n\n\\[\\[row\\[i\\] for row in x\\] for i in range(3)\\]\n\n我们仔细观察一下，row\\[i\\]中的i来源于后面的i，也就是i是由后面的列表推导式生成的，因此i的取值可以是：0、1、2。然后上面的x就是原来的列表x（即\\[\\[1, 2, 3\\], \\[4, 5, 6\\]\\]）。\n\n接下来，\\[\\[row\\[i\\] for row in x\\] for i in range(3)\\]这个列表推导式生成的是下面这样的一个列表：\n\n\\[\\[row\\[0\\] for row in x\\], \\[row\\[1\\] for row in x\\], \\[row\\[2\\] for row in x\\]\\]\n\n\\[row\\[0\\] for row in x\\]的结果是\\[1, 4\\]，\\[row\\[1\\] for row in x\\]的结果是\\[2, 5\\]，\\[row\\[2\\] for row in x\\]的结果是\\[3, 6\\]，所以最终结果为：\n\n\\[\\[1, 4\\], \\[2, 5\\], \\[3, 6\\]\\]"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、问答题",
+      "type": "short_answer",
+      "questions": [
+        {
+          "number": 1,
+          "type": "short_answer",
+          "stem": ". 请简单说明一下列表和元组的区别是什么？",
+          "id": "ch02-sh-01",
+          "answer": ""
+        },
+        {
+          "number": 2,
+          "type": "short_answer",
+          "stem": ". 为什么应尽量从列表的尾部进行元素的增加与删除操作？",
+          "id": "ch02-sh-02",
+          "answer": ""
+        },
+        {
+          "number": 3,
+          "type": "short_answer",
+          "stem": ". 请简述一下ASCII、Unicode、UTF-8分别是什么？",
+          "id": "ch02-sh-03",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "name": "五、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": ". 求出100\\~200之间不能被3整除的整数，要求以每行5个数字的格式输出。（提示：使用列表来保存结果）\n\n答案：\n\nnums = \\[\\]\n\n\\# 将结果保存到列表nums中\n\nfor i in range(100, 201):\n\nif i % 3 == 0:\n\ncontinue\n\nnums.append(i)\n\n\\# 输出nums\n\nfor i in range(len(nums)):\n\nprint(nums\\[i\\], end=\\' \\')\n\n\\# 注意i是从0开始，所以这里要先加上1\n\nif (i + 1) % 5 == 0:\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "answer": "nums = \\[\\]\n\n\\# 将结果保存到列表nums中\n\nfor i in range(100, 201):\n\nif i % 3 == 0:\n\ncontinue\n\nnums.append(i)\n\n\\# 输出nums\n\nfor i in range(len(nums)):\n\nprint(nums\\[i\\], end=\\' \\')\n\n\\# 注意i是从0开始，所以这里要先加上1\n\nif (i + 1) % 5 == 0:\n\nprint(\\'\\\\n\\', end=\\'\\')",
+          "id": "ch02-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 将10个整数输入到一个列表中，然后分别统计其中正数、负数和0的个数，最后输出结果。\n\n答案：\n\nnums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 10, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# 统计个数\n\ncount1 = 0\n\ncount2 = 0\n\ncount3 = 0\n\nfor num in nums:\n\nif num \\> 0:\n\ncount1 = count1 + 1\n\nelif num \\< 0:\n\ncount2 = count2 + 1\n\nelse:\n\ncount3 = count3 + 1\n\nprint(\\'正数个数：\\', count1)\n\nprint(\\'负数个数：\\', count2)\n\nprint(\\'0的个数：\\', count3)",
+          "answer": "nums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 10, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# 统计个数\n\ncount1 = 0\n\ncount2 = 0\n\ncount3 = 0\n\nfor num in nums:\n\nif num \\> 0:\n\ncount1 = count1 + 1\n\nelif num \\< 0:\n\ncount2 = count2 + 1\n\nelse:\n\ncount3 = count3 + 1\n\nprint(\\'正数个数：\\', count1)\n\nprint(\\'负数个数：\\', count2)\n\nprint(\\'0的个数：\\', count3)",
+          "id": "ch02-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 将5个整数输入到一个数组中，然后分别计算数组的最大值、最小值和平均数，最后输出结果。\n\n答案：\n\n需要注意的是，我们在一个for循环中就可以求出最大值、最小值和平均数了，没必要使用3个for循环。如果使用3个for循环，代码的性能效率就低了很多。\n\n实现代码如下：\n\nnums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 5, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# 进行计算\n\nmax = nums\\[0\\]; \\# max用于保存最大值，初始值是数组第1个元素\n\nmin = nums\\[0\\]; \\# min用于保存最小值，初始值是数组第1个元素\n\nsum = nums\\[0\\]; \\# sum用于保存累加的和，初始值是数组第1个元素\n\nfor i in range(1, len(nums)):\n\nif max \\< nums\\[i\\]:\n\nmax = nums\\[i\\]\n\nif min \\> nums\\[i\\]:\n\nmin = nums\\[i\\]\n\nsum = sum + nums\\[i\\]\n\n\\# 输出结果\n\nprint(\\'最大值：\\', max)\n\nprint(\\'最小值：\\', min)\n\nprint(\\'平均数：\\', sum / 5)",
+          "answer": "需要注意的是，我们在一个for循环中就可以求出最大值、最小值和平均数了，没必要使用3个for循环。如果使用3个for循环，代码的性能效率就低了很多。\n\n实现代码如下：\n\nnums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 5, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# 进行计算\n\nmax = nums\\[0\\]; \\# max用于保存最大值，初始值是数组第1个元素\n\nmin = nums\\[0\\]; \\# min用于保存最小值，初始值是数组第1个元素\n\nsum = nums\\[0\\]; \\# sum用于保存累加的和，初始值是数组第1个元素\n\nfor i in range(1, len(nums)):\n\nif max \\< nums\\[i\\]:\n\nmax = nums\\[i\\]\n\nif min \\> nums\\[i\\]:\n\nmin = nums\\[i\\]\n\nsum = sum + nums\\[i\\]\n\n\\# 输出结果\n\nprint(\\'最大值：\\', max)\n\nprint(\\'最小值：\\', min)\n\nprint(\\'平均数：\\', sum / 5)",
+          "id": "ch02-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 将5个整数输入到一个列表中，然后将最小值和第一个数交换，最后输出交换后的数组的所有元素。\n\n答案：\n\nnums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 5, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# min用于保存最小值，初始值是数组第1个元素\n\nmin = nums\\[0\\]\n\n\\# index用于保存最小值的下标，初始值是下标0\n\nindex = 0\n\nfor i in range(1, len(nums)):\n\nif min \\> nums\\[i\\]:\n\nmin = nums\\[i\\]\n\nindex = i\n\n\\# 交换数据（如果index为0，那么原来的第1个数就是最小的，此时没必要交换）\n\nif index \\> 0:\n\ntemp = nums\\[0\\]\n\nnums\\[0\\] = nums\\[index\\]\n\nnums\\[index\\] = temp\n\n\\# 输出结果\n\nprint(nums)",
+          "answer": "nums = \\[\\]\n\n\\# 输入数据\n\nfor i in range(0, 5, 1):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个整数：\\')\n\na = int(a)\n\nnums.append(a)\n\n\\# min用于保存最小值，初始值是数组第1个元素\n\nmin = nums\\[0\\]\n\n\\# index用于保存最小值的下标，初始值是下标0\n\nindex = 0\n\nfor i in range(1, len(nums)):\n\nif min \\> nums\\[i\\]:\n\nmin = nums\\[i\\]\n\nindex = i\n\n\\# 交换数据（如果index为0，那么原来的第1个数就是最小的，此时没必要交换）\n\nif index \\> 0:\n\ntemp = nums\\[0\\]\n\nnums\\[0\\] = nums\\[index\\]\n\nnums\\[index\\] = temp\n\n\\# 输出结果\n\nprint(nums)",
+          "id": "ch02-co-04"
+        },
+        {
+          "number": 5,
+          "type": "coding",
+          "stem": ". 将\\'red\\'、\\'orange\\'、\\'yellow\\'、\\'green\\'、\\'blue\\'这5个字符串依次输入到一个列表中（注意是依次），最后得到的列表的值是：\\[\\'blue\\', \\'green\\', \\'yellow\\', \\'orange\\', \\'red\\'\\]。请使用两种方式来实现。\n\n答案：\n\n实现方式（1）：\n\ncolors = \\[\\]\n\nfor i in range(5):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个字符串：\\')\n\ncolors.append(a)\n\ncolors.reverse()\n\nprint(colors)\n\n实现方式（2）：\n\ncolors = \\[\\]\n\nfor i in range(5):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个字符串：\\')\n\ncolors.insert(0, a)\n\nprint(colors)",
+          "answer": "**实现方式（1）：**\n\ncolors = \\[\\]\n\nfor i in range(5):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个字符串：\\')\n\ncolors.append(a)\n\ncolors.reverse()\n\nprint(colors)\n\n**实现方式（2）：**\n\ncolors = \\[\\]\n\nfor i in range(5):\n\na = input(\\'请输入第\\' + str(i+1) + \\'个字符串：\\')\n\ncolors.insert(0, a)\n\nprint(colors)",
+          "id": "ch02-co-05"
+        },
+        {
+          "number": 6,
+          "type": "coding",
+          "stem": ". 下面有两个列表，请获取这两个列表中相同的元素，并且把结果存放到一个新的列表中。\n\nlist1 = \\[11, 22, 33, 44\\]\n\nlist2 = \\[22, 44, 66, 88\\]\n\n答案：\n\nlist1 = \\[11, 22, 33, 44\\]\n\nlist2 = \\[22, 44, 66, 88\\]\n\nresult = \\[\\]\n\nfor item in list1:\n\nif item in list2:\n\nresult.append(item)\n\nprint(result)",
+          "answer": "list1 = \\[11, 22, 33, 44\\]\n\nlist2 = \\[22, 44, 66, 88\\]\n\nresult = \\[\\]\n\nfor item in list1:\n\nif item in list2:\n\nresult.append(item)\n\nprint(result)",
+          "id": "ch02-co-06"
+        },
+        {
+          "number": 7,
+          "type": "coding",
+          "stem": ". 有四个数字：1、2、3、4，能组成多少个互不相同且无重复数字的三位数？请将所有情况保存到一个列表中，最后把结果打印出来。\n\n答案：\n\nresult = \\[\\]\n\nfor i in range(1, 5):\n\nfor j in range(1, 5):\n\nfor k in range(1, 5):\n\nif (i != j) and (i != k) and (j !=k):\n\nnum = i \\* 100 + j \\* 10 + k\n\nresult.append(num)\n\nprint(result)",
+          "answer": "result = \\[\\]\n\nfor i in range(1, 5):\n\nfor j in range(1, 5):\n\nfor k in range(1, 5):\n\nif (i != j) and (i != k) and (j !=k):\n\nnum = i \\* 100 + j \\* 10 + k\n\nresult.append(num)\n\nprint(result)",
+          "id": "ch02-co-07"
+        },
+        {
+          "number": 8,
+          "type": "coding",
+          "stem": ". 将一个二维列表的行和列的元素互换，然后存到另一个二维列表中，最后输出结果。比如：\n\na = \\[$\\begin{matrix}\n1 & 2 & 3 \\\\\n4 & 5 & 6\n\\end{matrix}$\\] → b =$\\ \\lbrack\\begin{matrix}\n1 & 4 \\\\\n2 & 5 \\\\\n3 & 6\n\\end{matrix}\\rbrack$\n\n答案：\n\n思路很简单，只要将a\\[j\\]\\[i\\]放到b\\[i\\]\\[j\\]中就可以了。\n\n实现代码如下：\n\na = \\[\\[1, 2, 3\\], \\[4, 5, 6\\]\\]\n\nb = \\[\\]\n\nfor i in range(3):\n\nrow = \\[\\]\n\nfor j in range(2):\n\nrow.append(a\\[j\\]\\[i\\])\n\nb.append(row)\n\nprint(b)",
+          "answer": "思路很简单，只要将a\\[j\\]\\[i\\]放到b\\[i\\]\\[j\\]中就可以了。\n\n实现代码如下：\n\na = \\[\\[1, 2, 3\\], \\[4, 5, 6\\]\\]\n\nb = \\[\\]\n\nfor i in range(3):\n\nrow = \\[\\]\n\nfor j in range(2):\n\nrow.append(a\\[j\\]\\[i\\])\n\nb.append(row)\n\nprint(b)",
+          "id": "ch02-co-08"
+        }
+      ]
+    }
+  ]
+}

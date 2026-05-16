@@ -1,0 +1,666 @@
+{
+  "id": "ch06",
+  "title": "函数",
+  "order": 6,
+  "total_questions": 35,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": "如果想要从函数中返回一个值，必须使用以下哪个关键字？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "continue"
+            },
+            {
+              "label": "B",
+              "text": "break"
+            },
+            {
+              "label": "C",
+              "text": "return"
+            },
+            {
+              "label": "D",
+              "text": "exit"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-01",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". 如果函数中没有return语句，或return语句不显式返回任何值，那么该函数的返回值是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "True"
+            },
+            {
+              "label": "B",
+              "text": "False"
+            },
+            {
+              "label": "C",
+              "text": "0"
+            },
+            {
+              "label": "D",
+              "text": "None"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-02",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": "下面有关函数的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "函数至少要有一个参数，不能没有参数"
+            },
+            {
+              "label": "B",
+              "text": "大多数情况下，函数的实参个数跟形参个数相同"
+            },
+            {
+              "label": "C",
+              "text": "在函数内部定义的变量是全局变量"
+            },
+            {
+              "label": "D",
+              "text": "任何函数都必须要有返回值"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-03",
+          "answer": [
+            "B"
+          ],
+          "explanation": "A中，函数可以没有参数。\n\nB中，说成\"大多数情况下\"是正确的，如说成是\"一定\"那就是错误的。\n\nC中，函数内部定义的变量是局部变量。\n\nD中，函数不一定要有返回值。"
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 下面有关函数的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "函数定义不一定要放在函数调用之前"
+            },
+            {
+              "label": "B",
+              "text": "函数内部可以再定义一个函数"
+            },
+            {
+              "label": "C",
+              "text": "在result = fn()语句中，fn()函数可以没有返回值"
+            },
+            {
+              "label": "D",
+              "text": "如果函数没有显式返回一个值，那么默认就是返回None"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-04",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 下面有关函数的说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "实参和形参可以同名"
+            },
+            {
+              "label": "B",
+              "text": "函数可以没有参数"
+            },
+            {
+              "label": "C",
+              "text": "函数可以没有返回值"
+            },
+            {
+              "label": "D",
+              "text": "函数内定义的变量，可以在函数外访问到"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-05",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 如果已定义的函数有返回值，那么下面说法中，不正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "函数调用可以出现在表达式中"
+            },
+            {
+              "label": "B",
+              "text": "函数调用可以作为另一个函数的实参"
+            },
+            {
+              "label": "C",
+              "text": "函数调用可以作为另一个函数的形参"
+            },
+            {
+              "label": "D",
+              "text": "函数调用可以放在print()语句中"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-06",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": ". 下面有关函数参数传递方式的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "数据只能从实参单向传递给形参"
+            },
+            {
+              "label": "B",
+              "text": "数据可以在实参和形参之间双向传递"
+            },
+            {
+              "label": "C",
+              "text": "数据只能从形参单向传递给实参"
+            },
+            {
+              "label": "D",
+              "text": "数据在实参和形参之间，既可以单向传递，也可以双向传递"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-07",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": ". 下面有关函数的说法中，正确的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "函数形参不需要声明类型"
+            },
+            {
+              "label": "B",
+              "text": "如果函数不需要接收参数，则函数名后面的括号也无需保留"
+            },
+            {
+              "label": "C",
+              "text": "函数必须指明其返回值类型"
+            },
+            {
+              "label": "D",
+              "text": "函数体必须和def关键字对齐"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-08",
+          "answer": [
+            "A"
+          ],
+          "explanation": "A中，函数的形参是不需要声明类型的，形参的类型由实参的类型决定。\n\nB中，无论有没有参数，函数名后面的括号都必须要有。\n\nC中，函数不需要指定返回值类型。\n\nD中，函数体应该缩进4个空格。"
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": ". 直接或间接调用函数本身的函数叫做（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "闭包函数"
+            },
+            {
+              "label": "B",
+              "text": "递归函数"
+            },
+            {
+              "label": "C",
+              "text": "lambda表达式"
+            },
+            {
+              "label": "D",
+              "text": "匿名函数"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-09",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 10,
+          "type": "single_choice",
+          "stem": ". 表达式max({3 \\* i for i in range(0, 10, 5)})的值为（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "10"
+            },
+            {
+              "label": "C",
+              "text": "15"
+            },
+            {
+              "label": "D",
+              "text": "30"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-10",
+          "answer": [
+            "C"
+          ],
+          "explanation": "range(0, 10, 5)返回的值包括0和5（但不包括10），然后使用集合推导式的方式推算一下就知道结果为15了。"
+        },
+        {
+          "number": 11,
+          "type": "single_choice",
+          "stem": ". 调用下面这个函数，其返回的值为（ ）。\n\ndef myfn():\n\npass",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "空字符串"
+            },
+            {
+              "label": "C",
+              "text": "None"
+            },
+            {
+              "label": "D",
+              "text": "语法有误，程序报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-11",
+          "answer": [
+            "C"
+          ],
+          "explanation": "如果函数中没有return语句，或return语句不显式返回任何值，那么该函数的返回值是None。"
+        },
+        {
+          "number": 12,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的运行结果是（ ）。\n\ndef fn():\n\nprint(a)\n\nfn",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "1"
+            },
+            {
+              "label": "C",
+              "text": "None"
+            },
+            {
+              "label": "D",
+              "text": "报错"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-12",
+          "answer": [
+            "D"
+          ]
+        },
+        {
+          "number": 13,
+          "type": "single_choice",
+          "stem": "下面这段Python代码的运行结果是（ ）。\n\nresult = sum(range(1, 10), 5)\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "45"
+            },
+            {
+              "label": "B",
+              "text": "50"
+            },
+            {
+              "label": "C",
+              "text": "55"
+            },
+            {
+              "label": "D",
+              "text": "60"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-13",
+          "answer": [
+            "B"
+          ],
+          "explanation": "注意，range(1, 10)的范围是不包含10的。"
+        },
+        {
+          "number": 14,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\ndef fn(n)\n\nreturn n \\* n\n\nresult = fn(fn(fn(2)))\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2"
+            },
+            {
+              "label": "B",
+              "text": "64"
+            },
+            {
+              "label": "C",
+              "text": "128"
+            },
+            {
+              "label": "D",
+              "text": "256"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-14",
+          "answer": [
+            "D"
+          ],
+          "explanation": "fn(fn(fn(2)))其实是一个嵌套函数，我们只需要从内到外一层一层地计算就可以了。"
+        },
+        {
+          "number": 15,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\na = 10\n\ndef fn():\n\na = 100\n\nfn()\n\nprint(a)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10"
+            },
+            {
+              "label": "B",
+              "text": "100"
+            },
+            {
+              "label": "C",
+              "text": "110"
+            },
+            {
+              "label": "D",
+              "text": "10100"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-15",
+          "answer": [
+            "A"
+          ],
+          "explanation": "在函数外部定义的变量，内部修改该变量的值，并不会影响外部变量的值。"
+        },
+        {
+          "number": 16,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\ndef calculate(x=3, y=2, z=10):\n\nreturn(x \\*\\* y \\* z)\n\nh = 2\n\nw = 3\n\nprint(calculate(h, w))",
+          "choices": [
+            {
+              "label": "A",
+              "text": "60"
+            },
+            {
+              "label": "B",
+              "text": "70"
+            },
+            {
+              "label": "C",
+              "text": "80"
+            },
+            {
+              "label": "D",
+              "text": "90"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-16",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 17,
+          "type": "single_choice",
+          "stem": ". 下面定义了一个函数show()，则使用哪一种调用方式会报错。（ ）\n\ndef show(items):\n\nfor item in items:\n\nprint(item)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "show(3, 4)"
+            },
+            {
+              "label": "B",
+              "text": "show(\\'abc\\')"
+            },
+            {
+              "label": "C",
+              "text": "show(\\[1, 2, 3\\])"
+            },
+            {
+              "label": "D",
+              "text": "show((1, 2, 3))"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-17",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 18,
+          "type": "single_choice",
+          "stem": ". 下面这段Python代码的运行结果是（ ）。\n\ndef swap(lst):\n\ntemp = lst\\[0\\]\n\nlst\\[0\\] = lst\\[1\\]\n\nlst\\[1\\] = temp\n\nlst = \\[1, 2\\]\n\nswap(lst)\n\nprint(lst)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\[1, 2\\]"
+            },
+            {
+              "label": "B",
+              "text": "\\[2, 1\\]"
+            },
+            {
+              "label": "C",
+              "text": "\\[2, 2\\]"
+            },
+            {
+              "label": "D",
+              "text": "\\[1, 1\\]"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch06-si-18",
+          "answer": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". Python不允许使用关键字作为变量名，但允许使用内置函数名作为变量名，不过此时该函数就失去了原来的功能。",
+          "id": "ch06-tr-01",
+          "answer": "true"
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 调用函数时传递的实参个数必须与函数形参个数相等才行。",
+          "id": "ch06-tr-02",
+          "answer": "false",
+          "explanation": "实参个数并不一定要和形参个数相等。比如下面这个函数，形参只有一个，实参却有3个。这种其实是属于不定参数，在后面第13章中会介绍。\n\ndef fn(\\*args):\n\nprint(args)\n\nfn(1, 2, 3)"
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 在调用函数时，必须牢记函数形参顺序才能正确传值。",
+          "id": "ch06-tr-03",
+          "answer": "false",
+          "explanation": "如果使用关键字参数，就不需要记住函数的形参顺序。"
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". 实参与形参的名字必须相同。",
+          "id": "ch06-tr-04",
+          "answer": "false"
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 在函数中没有任何办法可以通过形参来影响实参的值。",
+          "id": "ch06-tr-05",
+          "answer": "false"
+        },
+        {
+          "number": 6,
+          "type": "true_false",
+          "stem": ". 调用带有默认值参数的函数时，不能为默认值参数传递任何值，必须使用函数定义时设置的默认值。",
+          "id": "ch06-tr-06",
+          "answer": "false"
+        },
+        {
+          "number": 7,
+          "type": "true_false",
+          "stem": ". 定义函数时，带有默认值的参数必须出现在不带默认值参数的右端，任何一个带有默认值的参数右边不允许出现没有默认值的参数。",
+          "id": "ch06-tr-07",
+          "answer": "true"
+        },
+        {
+          "number": 8,
+          "type": "true_false",
+          "stem": ". Python定义函数时必须指定返回值类型。",
+          "id": "ch06-tr-08",
+          "answer": "false"
+        },
+        {
+          "number": 9,
+          "type": "true_false",
+          "stem": ". 函数中的return语句一定能够得到执行。",
+          "id": "ch06-tr-09",
+          "answer": "false"
+        },
+        {
+          "number": 10,
+          "type": "true_false",
+          "stem": ". 一个函数中只允许有一条return语句。",
+          "id": "ch06-tr-10",
+          "answer": "false",
+          "explanation": "一个函数可以有多条return语句，不过最终只会执行其中一条return语句。"
+        },
+        {
+          "number": 11,
+          "type": "true_false",
+          "stem": ". 如果在函数内部有语句return 666，那么该函数一定返回整数666。",
+          "id": "ch06-tr-11",
+          "answer": "false",
+          "explanation": "如果是放在条件语句中，程序不走return 666这个分支，就不一定返回666。"
+        },
+        {
+          "number": 12,
+          "type": "true_false",
+          "stem": ". 函数的返回值如果多于1个，则Python默认将它们处理成一个字典。",
+          "id": "ch06-tr-12",
+          "answer": "false",
+          "explanation": "函数的返回值只能有1个，如果想要返回多个值，应该使用元组或列表来返回，但此时本质上还是只返回1个值。"
+        },
+        {
+          "number": 13,
+          "type": "true_false",
+          "stem": ". 全局变量会增加不同函数之间的隐式耦合度，从而降低代码可读性，因此应尽量避免过多使用全局变量。",
+          "id": "ch06-tr-13",
+          "answer": "true"
+        },
+        {
+          "number": 14,
+          "type": "true_false",
+          "stem": ". 递归调用语句不允许出现在循环结构中。",
+          "id": "ch06-tr-14",
+          "answer": "false"
+        },
+        {
+          "number": 15,
+          "type": "true_false",
+          "stem": ". 一个算法的递归实现往往可以使用循环实现来等价表示，但是大多数情况下递归表达的效率要高一些。",
+          "id": "ch06-tr-15",
+          "answer": "false"
+        },
+        {
+          "number": 16,
+          "type": "true_false",
+          "stem": ". 不同作用域中的同名变量之间互相不影响。也就是说，在不同的作用域内可以定义同名的变量。",
+          "id": "ch06-tr-16",
+          "answer": "true"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". 下面这段Python代码的运行结果依次是 、 、 。\n\ndef getsum(a, b=3, c=5):\n\nreturn sum(\\[a, b, c\\])\n\nprint(getsum(4))\n\nprint(getsum(4, 2))\n\nprint(getsum(a=4, c=2))",
+          "id": "ch06-fi-01",
+          "answer": [
+            "sum(range(1, 101))"
+          ]
+        }
+      ]
+    }
+  ]
+}

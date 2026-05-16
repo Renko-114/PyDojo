@@ -1,0 +1,454 @@
+{
+  "id": "ch09",
+  "title": "模块",
+  "order": 9,
+  "total_questions": 28,
+  "sections": [
+    {
+      "order": 1,
+      "name": "一、选择题",
+      "type": "single_choice",
+      "questions": [
+        {
+          "number": 1,
+          "type": "single_choice",
+          "stem": ". round(3.1415, 3)这一句代码返回的值是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3.141"
+            },
+            {
+              "label": "B",
+              "text": "3.142"
+            },
+            {
+              "label": "C",
+              "text": "3.140"
+            },
+            {
+              "label": "D",
+              "text": "3.1410"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-01",
+          "answer": [
+            "B"
+          ],
+          "explanation": "round(3.1415, 3)表示保留3位小数，并且对第4位小数四舍五入。"
+        },
+        {
+          "number": 2,
+          "type": "single_choice",
+          "stem": ". round(6.66)这一句代码返回的值是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "6"
+            },
+            {
+              "label": "B",
+              "text": "7"
+            },
+            {
+              "label": "C",
+              "text": "6.6"
+            },
+            {
+              "label": "D",
+              "text": "6.7"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-02",
+          "answer": [
+            "B"
+          ],
+          "explanation": "如果round()函数没有设置第2个参数，那么默认就是返回整数，并且对第1个小数四舍五入。"
+        },
+        {
+          "number": 3,
+          "type": "single_choice",
+          "stem": ". 下列Python表达式中，值为偶数的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "12 \\* 3 % 5"
+            },
+            {
+              "label": "B",
+              "text": "len(\\'welcome\\')"
+            },
+            {
+              "label": "C",
+              "text": "math.floor(3.9)"
+            },
+            {
+              "label": "D",
+              "text": "math.ceil(3.1)"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-03",
+          "answer": [
+            "D"
+          ],
+          "explanation": "math.floor()是向下取整，math.ceil()是向上取整。"
+        },
+        {
+          "number": 4,
+          "type": "single_choice",
+          "stem": ". 假设a = 3，b = 4，c = 5，则下列表达式中，运算结果值最大的是（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "math.sqrt(b)"
+            },
+            {
+              "label": "B",
+              "text": "abs(a - b)"
+            },
+            {
+              "label": "C",
+              "text": "int(2 \\* a - c / b)"
+            },
+            {
+              "label": "D",
+              "text": "a \\*\\* 2 + b \\*\\* 2 - c \\*\\* 2"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-04",
+          "answer": [
+            "C"
+          ],
+          "explanation": "A中，math.sqrt(4)等于2.0。\n\nB中，abs(3-4)等于1。\n\nC中，int(2\\*3-5/4)等于int(6-1.25)，也就是4。\n\nD中，3\\*\\*2+4\\*\\*2-5\\*\\*2=9+16-25=0。"
+        },
+        {
+          "number": 5,
+          "type": "single_choice",
+          "stem": ". 如果想要从列表中随机获取一个元素，我们可以使用random模块的（ ）方法。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "randint()"
+            },
+            {
+              "label": "B",
+              "text": "random()"
+            },
+            {
+              "label": "C",
+              "text": "choice()"
+            },
+            {
+              "label": "D",
+              "text": "shuffle()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-05",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 6,
+          "type": "single_choice",
+          "stem": ". 在random模块中，下面哪个函数的功能是生成一个\\[m,n)之间的随机小数？",
+          "choices": [
+            {
+              "label": "A",
+              "text": "random(m,n)"
+            },
+            {
+              "label": "B",
+              "text": "uniform(m,n)"
+            },
+            {
+              "label": "C",
+              "text": "randrange(m, n)"
+            },
+            {
+              "label": "D",
+              "text": "choice(m, n)"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-06",
+          "answer": [
+            "B"
+          ]
+        },
+        {
+          "number": 7,
+          "type": "single_choice",
+          "stem": ". 通过random.randint(1, 100)，可以获得（ ）。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "\\[1, 100\\]区间的随机整数"
+            },
+            {
+              "label": "B",
+              "text": "\\[1, 100)区间的随机整数"
+            },
+            {
+              "label": "C",
+              "text": "(1, 100\\]区间的随机整数"
+            },
+            {
+              "label": "D",
+              "text": "(1, 100)区间的随机整数"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-07",
+          "answer": [
+            "A"
+          ]
+        },
+        {
+          "number": 8,
+          "type": "single_choice",
+          "stem": "在time模块中，如果想要将本地时间转化为想要的格式，我们可以使用（ ）函数。",
+          "choices": [
+            {
+              "label": "A",
+              "text": "time()"
+            },
+            {
+              "label": "B",
+              "text": "localtime()"
+            },
+            {
+              "label": "C",
+              "text": "strftime()"
+            },
+            {
+              "label": "D",
+              "text": "format()"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-08",
+          "answer": [
+            "C"
+          ]
+        },
+        {
+          "number": 9,
+          "type": "single_choice",
+          "stem": "如果当前系统时间为\"2024年5月20日 星期一\"，则下面程序的输出结果为（ ）。\n\nimport time\n\nlocal = time.localtime(time.time())\n\nresult = time.strftime(\\'%Y-%m-%d %A\\', local)\n\nprint(result)",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2024-05-20 Monday"
+            },
+            {
+              "label": "B",
+              "text": "2024-5-20 Monday"
+            },
+            {
+              "label": "C",
+              "text": "2024-05-20 星期一"
+            },
+            {
+              "label": "D",
+              "text": "2024-5-20 星期一"
+            }
+          ],
+          "is_multi_select": false,
+          "id": "ch09-si-09",
+          "answer": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、判断题",
+      "type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "type": "true_false",
+          "stem": ". 只有Python扩展库才需要导入以后才能使用其中的对象，Python标准库不需要导入即可使用其中的所有对象和方法。",
+          "id": "ch09-tr-01",
+          "answer": [
+            "sqrt()"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "true_false",
+          "stem": ". 尽管可以使用 import 语句一次导入任意多个标准库或扩展库，但是仍建议每次只导入一个标准库或扩展库。",
+          "id": "ch09-tr-02",
+          "answer": [
+            "3",
+            "3.142"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "true_false",
+          "stem": ". 表达式pow(3, 2) == 3 \\*\\* 2返回的值为True。",
+          "id": "ch09-tr-03",
+          "answer": [
+            "shuffle()"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "true_false",
+          "stem": ". Python标准库random的randint(m, n)函数用来生成一个\\[m, n\\]区间上的随机整数。",
+          "id": "ch09-tr-04",
+          "answer": [
+            ".pyc"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "true_false",
+          "stem": ". 假设random模块已导入，那么表达式random.sample(range(10), 20)的作用是生成20个不重复的整数。",
+          "id": "ch09-tr-05",
+          "answer": [
+            "pyc"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "二、填空题",
+      "type": "fill_blank",
+      "questions": [
+        {
+          "number": 1,
+          "type": "fill_blank",
+          "stem": ". Python标准库math中用来计算平方根的函数是 。",
+          "id": "ch09-fi-01",
+          "answer": [
+            "sqrt()"
+          ]
+        },
+        {
+          "number": 2,
+          "type": "fill_blank",
+          "stem": ". 表达式round(3.4)的值为 ，表达式round(3.1415, 3)的值为 。",
+          "id": "ch09-fi-02",
+          "answer": [
+            "3",
+            "3.142"
+          ]
+        },
+        {
+          "number": 3,
+          "type": "fill_blank",
+          "stem": ". random模块中 函数的作用是将列表中的元素随机乱序。",
+          "id": "ch09-fi-03",
+          "answer": [
+            "shuffle()"
+          ]
+        },
+        {
+          "number": 4,
+          "type": "fill_blank",
+          "stem": ". Python源代码程序编译后的文件扩展名为 。",
+          "id": "ch09-fi-04",
+          "answer": [
+            ".pyc"
+          ]
+        },
+        {
+          "number": 5,
+          "type": "fill_blank",
+          "stem": ". 为了提高Python代码运行速度和进行适当的保密，可以将Python程序文件编译为扩\n\n展名为 的文件。",
+          "id": "ch09-fi-05",
+          "answer": [
+            "pyc"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "三、问答题",
+      "type": "short_answer",
+      "questions": [
+        {
+          "number": 1,
+          "type": "short_answer",
+          "stem": ". 请简单说一下\"\\_\\_name\\_\\_\"这个变量的作用是什么？",
+          "id": "ch09-sh-01",
+          "answer": "如果不做任何处理，默认情况下，当一个模块被另一个程序引入时，该模块中的所有程序块都将运行。如果想在模块被引入时，模块中的某一程序块不被执行，那么此时可以使用\\_\\_name\\_\\_变量来使该程序块仅在该模块自身运行时执行。\n\n每个模块都有一个\\_\\_name\\_\\_变量，当其值是\\\"\\_\\_main\\_\\_\\\"时，表示该模块自身在运行。如果是其他值，则表示该模块被引入。"
+        },
+        {
+          "number": 2,
+          "type": "short_answer",
+          "stem": ". 请简述一下.py和.pyc文件之间有什么区别？",
+          "id": "ch09-sh-02",
+          "answer": ".py文件是程序的源代码，.pyc文件是程序的编译字节码。在执行一个.py文件时，Python会查找它的编译版本（即.pyc文件）。\n\n如果\\_\\_pycache\\_\\_文件夹中不存在对应的.pyc文件，解释器将该.py文件编译成.pyc文件并运行，并且将一个.pyc文件保存到\\_\\_pycache\\_\\_的文件夹下。如果\\_\\_pycache\\_\\_文件夹存在对应的.pyc文件，就会运行该.pyc文件。"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "四、编程题",
+      "type": "coding",
+      "questions": [
+        {
+          "number": 1,
+          "type": "coding",
+          "stem": ". 请分别写出下面范围内的Python表达式。\n\n（1）0到m之间（不包含m）的随机整数。\n\n（2）0到m之间（不包含m）的随机浮点数。\n\n答案：\n\n注意上面提到\"随机数的范围不包含m\"，而random.randint(0, m)是包含m的，所以我们应该写成random.randint(0, m-1)。\n\n（1）random.randint(0, m-1)\n\n（2）random.uniform(0, m)",
+          "answer": "注意上面提到\"随机数的范围不包含m\"，而random.randint(0, m)是包含m的，所以我们应该写成random.randint(0, m-1)。\n\n（1）random.randint(0, m-1)\n\n（2）random.uniform(0, m)",
+          "id": "ch09-co-01"
+        },
+        {
+          "number": 2,
+          "type": "coding",
+          "stem": ". 请编写一个程序，用于生成一个10个元素的列表，元素的值是1\\~100之间的不重复的随机数。\n\n答案：\n\nimport random\n\nnums = list(range(1, 101))\n\nresult = random.sample(nums, 10)\n\nprint(result)",
+          "answer": "**\n\nimport random\n\nnums = list(range(1, 101))\n\nresult = random.sample(nums, 10)\n\nprint(result)",
+          "id": "ch09-co-02"
+        },
+        {
+          "number": 3,
+          "type": "coding",
+          "stem": ". 请定义一个get_random_code()函数用于生成一个列表，该列表包含5个不重复的验证码，每一个验证码的长度为4。其中，验证码只能由数字和字母组成（不区分大小写）。\n\n答案：\n\nimport random\n\ndef get_random_code(n):\n\ns = \\'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890\\'\n\nresult = \\[\\]\n\nwhile True:\n\nrnd_list = random.sample(s, n)\n\nrnd_str = \\'\\'.join(rnd_list)\n\nif (rnd_str not in result) and (len(result) \\< 5):\n\nresult.append(rnd_str)\n\nelse:\n\nbreak\n\nreturn result\n\nprint(get_random_code(4))\n\n在get_random_code()函数中，首先定义一个空列表result，用于保存结果。接下来定一个无限循环，在循环中每次获取一个4位验证码，如果\"验证码不存在于result中\"并且\"result的长度小于4\"，就将这个验证码添加到result中，否则的话就使用break退出这个无限循环。最后得到的result就是我们想要的结果。",
+          "answer": "**\n\nimport random\n\ndef get_random_code(n):\n\ns = \\'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890\\'\n\nresult = \\[\\]\n\nwhile True:\n\nrnd_list = random.sample(s, n)\n\nrnd_str = \\'\\'.join(rnd_list)\n\nif (rnd_str not in result) and (len(result) \\< 5):\n\nresult.append(rnd_str)\n\nelse:\n\nbreak\n\nreturn result\n\nprint(get_random_code(4))\n\n在get_random_code()函数中，首先定义一个空列表result，用于保存结果。接下来定一个无限循环，在循环中每次获取一个4位验证码，如果\"验证码不存在于result中\"并且\"result的长度小于4\"，就将这个验证码添加到result中，否则的话就使用break退出这个无限循环。最后得到的result就是我们想要的结果。",
+          "id": "ch09-co-03"
+        },
+        {
+          "number": 4,
+          "type": "coding",
+          "stem": ". 请定义一个get_random_card()函数，用于生成一个卡号，该卡号是一个包含10位纯数字的字符串。其中，卡号以\"520\"开头，然后以\"1314\"结尾。\n\n答案：\n\n卡号是10位数字，\"520\"占了3位，\"1314\"占了4位，也就是需要我们生成随机的3位数字。\n\n实现代码如下：\n\nimport random\n\ndef get_random_card():\n\ntemp = \\'\\'\n\nfor i in range(3):\n\nnum = random.randint(0, 9)\n\ntemp += str(num)\n\nresult = f\\'520{temp}1314\\'\n\nreturn result\n\ncard = get_random_card()\n\nprint(card)",
+          "answer": "**\n\n卡号是10位数字，\"520\"占了3位，\"1314\"占了4位，也就是需要我们生成随机的3位数字。\n\n**实现代码如下：**\n\nimport random\n\ndef get_random_card():\n\ntemp = \\'\\'\n\nfor i in range(3):\n\nnum = random.randint(0, 9)\n\ntemp += str(num)\n\nresult = f\\'520{temp}1314\\'\n\nreturn result\n\ncard = get_random_card()\n\nprint(card)",
+          "id": "ch09-co-04"
+        },
+        {
+          "number": 5,
+          "type": "coding",
+          "stem": ". 请设计一个抽奖游戏，其中一等奖的概率为5%，二等奖的概率为10%，三等奖的概率是20%，剩下的都是安慰奖。\n\n答案：\n\nimport random\n\ndef get_award():\n\nnum = random.randint(1, 100)\n\nif num \\>=1 and num \\<=5:\n\nprint(\\'一等奖\\')\n\nelif num \\>=6 and num \\<=15:\n\nprint(\\'二等奖\\')\n\nelif num \\>=16 and num \\<=35:\n\nprint(\\'三等奖\\')\n\nelse:\n\nprint(\\'安慰奖\\')\n\nget_award",
+          "answer": "import random\n\ndef get_award():\n\nnum = random.randint(1, 100)\n\nif num \\>=1 and num \\<=5:\n\nprint(\\'一等奖\\')\n\nelif num \\>=6 and num \\<=15:\n\nprint(\\'二等奖\\')\n\nelif num \\>=16 and num \\<=35:\n\nprint(\\'三等奖\\')\n\nelse:\n\nprint(\\'安慰奖\\')\n\nget_award()",
+          "id": "ch09-co-05"
+        },
+        {
+          "number": 6,
+          "type": "coding",
+          "stem": ". 输入一个n位整数（n小于10），然后计算该整数所有位的数字之和，请定义一个函数来实现。\n\n答案：\n\nimport math\n\ndef getsum(num):\n\nlength = len(str(num))\n\nresult = \\[\\]\n\nfor i in range(length):\n\ntemp = num / (math.pow(10, i))\n\nn = int(temp) % 10\n\nresult.append(n)\n\nreturn sum(result)\n\na = input(\\'请输入一个整数：\\')\n\na = int(a)\n\nprint(getsum(a))",
+          "answer": "import math\n\ndef getsum(num):\n\nlength = len(str(num))\n\nresult = \\[\\]\n\nfor i in range(length):\n\ntemp = num / (math.pow(10, i))\n\nn = int(temp) % 10\n\nresult.append(n)\n\nreturn sum(result)\n\na = input(\\'请输入一个整数：\\')\n\na = int(a)\n\nprint(getsum(a))",
+          "id": "ch09-co-06"
+        },
+        {
+          "number": 7,
+          "type": "coding",
+          "stem": ". 请分别使用time模块和datetime模块来获取当前日期时间，并且格式如下。\n\n2024/05/20 13:14 星期一\n\n答案：\n\n（1）使用time模块（非struc_time元组）\n\nimport time\n\ndays = {\n\n\\'Monday\\': \\'星期一\\',\n\n\\'Tuesday\\': \\'星期二\\',\n\n\\'Wednesday\\': \\'星期三\\',\n\n\\'Thursday\\': \\'星期四\\',\n\n\\'Friday\\': \\'星期五\\',\n\n\\'Saturday\\': \\'星期六\\',\n\n\\'Sunday\\': \\'星期日\\'\n\n}\n\nlocal = time.localtime(time.time())\n\nweek = time.strftime(\\'%A\\', local)\n\nresult = time.strftime(\\'%Y/%m/%d %H:%M \\', local) + days\\[week\\]\n\nprint(result)\n\n（2）使用time模块（struct_time元组）\n\nimport time\n\ndays = \\[\\'星期一\\', \\'星期二\\', \\'星期三\\', \\'星期四\\', \\'星期五\\', \\'星期六\\', \\'星期日\\'\\]\n\nlocal = time.localtime(time.time())\n\nyear = local.tm_year\n\nmonth = local.tm_mon\n\nday = local.tm_mday\n\nhour = local.tm_hour\n\nminute = local.tm_min\n\nwd = local.tm_wday\n\nweekday = days\\[wd\\]\n\nresult = f\\'{year}/{month}/{day}/ {hour}:{minute} {weekday}\\'\n\nprint(result)\n\n（3）使用datetime模块\n\nimport datetime as dt\n\ndays = {\n\n\\'Monday\\': \\'星期一\\',\n\n\\'Tuesday\\': \\'星期二\\',\n\n\\'Wednesday\\': \\'星期三\\',\n\n\\'Thursday\\': \\'星期四\\',\n\n\\'Friday\\': \\'星期五\\',\n\n\\'Saturday\\': \\'星期六\\',\n\n\\'Sunday\\': \\'星期日\\'\n\n}\n\nnow = dt.datetime.now()\n\nt = now.strftime(\\'%Y/%m/%d %H:%M \\')\n\nweek = dt.datetime.now().strftime(\\'%A\\')\n\nresult = t + days\\[week\\]\n\nprint(result)",
+          "answer": "**（1）使用time模块（非struc_time元组）**\n\nimport time\n\ndays = {\n\n\\'Monday\\': \\'星期一\\',\n\n\\'Tuesday\\': \\'星期二\\',\n\n\\'Wednesday\\': \\'星期三\\',\n\n\\'Thursday\\': \\'星期四\\',\n\n\\'Friday\\': \\'星期五\\',\n\n\\'Saturday\\': \\'星期六\\',\n\n\\'Sunday\\': \\'星期日\\'\n\n}\n\nlocal = time.localtime(time.time())\n\nweek = time.strftime(\\'%A\\', local)\n\nresult = time.strftime(\\'%Y/%m/%d %H:%M \\', local) + days\\[week\\]\n\nprint(result)\n\n**（2）使用time模块（struct_time元组）**\n\nimport time\n\ndays = \\[\\'星期一\\', \\'星期二\\', \\'星期三\\', \\'星期四\\', \\'星期五\\', \\'星期六\\', \\'星期日\\'\\]\n\nlocal = time.localtime(time.time())\n\nyear = local.tm_year\n\nmonth = local.tm_mon\n\nday = local.tm_mday\n\nhour = local.tm_hour\n\nminute = local.tm_min\n\nwd = local.tm_wday\n\nweekday = days\\[wd\\]\n\nresult = f\\'{year}/{month}/{day}/ {hour}:{minute} {weekday}\\'\n\nprint(result)\n\n**（3）使用datetime模块**\n\nimport datetime as dt\n\ndays = {\n\n\\'Monday\\': \\'星期一\\',\n\n\\'Tuesday\\': \\'星期二\\',\n\n\\'Wednesday\\': \\'星期三\\',\n\n\\'Thursday\\': \\'星期四\\',\n\n\\'Friday\\': \\'星期五\\',\n\n\\'Saturday\\': \\'星期六\\',\n\n\\'Sunday\\': \\'星期日\\'\n\n}\n\nnow = dt.datetime.now()\n\nt = now.strftime(\\'%Y/%m/%d %H:%M \\')\n\nweek = dt.datetime.now().strftime(\\'%A\\')\n\nresult = t + days\\[week\\]\n\nprint(result)",
+          "id": "ch09-co-07"
+        }
+      ]
+    }
+  ]
+}
